@@ -9,9 +9,9 @@
     "unidade_rotulo": "Unidade",
     "curva": "B",
     "giro": "MEDIO",
-    "estoque": 30,
-    "estoque_raw": 30,
-    "estoque_formatado": "30 un",
+    "estoque": 0,
+    "estoque_raw": 0,
+    "estoque_formatado": "0 un",
     "preco_venda": 15.98,
     "custo_liquido": 2.29,
     "margem_pdv": "57.6%",
@@ -20,9 +20,9 @@
     "ult_compra_str": "19/10/2026 (5d)",
     "dias_sem_venda": 0,
     "dias_sem_venda_str": "Hoje (0 dias)",
-    "idade_estoque": "1 Dias",
-    "dias_estoque": 0.5,
-    "data_coleta": "2026-12-02"
+    "idade_estoque": "0 Dias",
+    "dias_estoque": 0.0,
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -34,9 +34,9 @@
     "unidade_rotulo": "Quilo",
     "curva": "A",
     "giro": "ALTO",
-    "estoque": 587.115,
-    "estoque_raw": 587.115,
-    "estoque_formatado": "587,115 kg",
+    "estoque": 363.735,
+    "estoque_raw": 363.735,
+    "estoque_formatado": "363,735 kg",
     "preco_venda": 5.48,
     "custo_liquido": 2.28,
     "margem_pdv": "49.8%",
@@ -47,7 +47,7 @@
     "dias_sem_venda_str": "22 dias",
     "idade_estoque": "4 Dias",
     "dias_estoque": 3.8,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -59,9 +59,9 @@
     "unidade_rotulo": "Quilo",
     "curva": "A",
     "giro": "ALTO",
-    "estoque": 25.075,
-    "estoque_raw": 25.075,
-    "estoque_formatado": "25,075 kg",
+    "estoque": 15.255,
+    "estoque_raw": 15.255,
+    "estoque_formatado": "15,255 kg",
     "preco_venda": 10.98,
     "custo_liquido": 4.57,
     "margem_pdv": "64.9%",
@@ -72,7 +72,7 @@
     "dias_sem_venda_str": "Hoje (0 dias)",
     "idade_estoque": "5 Dias",
     "dias_estoque": 1.9,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -84,9 +84,9 @@
     "unidade_rotulo": "Quilo",
     "curva": "A",
     "giro": "ALTO",
-    "estoque": 242.37,
-    "estoque_raw": 242.37,
-    "estoque_formatado": "242,370 kg",
+    "estoque": 215.72,
+    "estoque_raw": 215.72,
+    "estoque_formatado": "215,720 kg",
     "preco_venda": 15.98,
     "custo_liquido": 4.54,
     "margem_pdv": "57.6%",
@@ -97,7 +97,7 @@
     "dias_sem_venda_str": "Hoje (0 dias)",
     "idade_estoque": "1 Dias",
     "dias_estoque": 2.7,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -109,9 +109,9 @@
     "unidade_rotulo": "Quilo",
     "curva": "A",
     "giro": "ALTO",
-    "estoque": 12.135,
-    "estoque_raw": 12.135,
-    "estoque_formatado": "12,135 kg",
+    "estoque": 11.36,
+    "estoque_raw": 11.36,
+    "estoque_formatado": "11,360 kg",
     "preco_venda": 12.98,
     "custo_liquido": 6.0,
     "margem_pdv": "57.7%",
@@ -122,7 +122,7 @@
     "dias_sem_venda_str": "Hoje (0 dias)",
     "idade_estoque": "3 Dias",
     "dias_estoque": 6.9,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -134,9 +134,9 @@
     "unidade_rotulo": "Quilo",
     "curva": "A",
     "giro": "ALTO",
-    "estoque": 139.51,
-    "estoque_raw": 139.51,
-    "estoque_formatado": "139,510 kg",
+    "estoque": 269.47,
+    "estoque_raw": 269.47,
+    "estoque_formatado": "269,470 kg",
     "preco_venda": 12.98,
     "custo_liquido": 4.8,
     "margem_pdv": "54.5%",
@@ -147,7 +147,7 @@
     "dias_sem_venda_str": "61 dias",
     "idade_estoque": "0 Dias",
     "dias_estoque": 0.0,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -159,9 +159,9 @@
     "unidade_rotulo": "Quilo",
     "curva": "A",
     "giro": "ALTO",
-    "estoque": 283.195,
-    "estoque_raw": 283.195,
-    "estoque_formatado": "283,195 kg",
+    "estoque": 192.945,
+    "estoque_raw": 192.945,
+    "estoque_formatado": "192,945 kg",
     "preco_venda": 10.98,
     "custo_liquido": 6.32,
     "margem_pdv": "55.3%",
@@ -172,7 +172,7 @@
     "dias_sem_venda_str": "Hoje (0 dias)",
     "idade_estoque": "1 Dias",
     "dias_estoque": 13.4,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -184,9 +184,9 @@
     "unidade_rotulo": "Quilo",
     "curva": "A",
     "giro": "ALTO",
-    "estoque": 39.865,
-    "estoque_raw": 39.865,
-    "estoque_formatado": "39,865 kg",
+    "estoque": 82.33,
+    "estoque_raw": 82.33,
+    "estoque_formatado": "82,330 kg",
     "preco_venda": 9.9,
     "custo_liquido": 4.42,
     "margem_pdv": "64.7%",
@@ -197,7 +197,7 @@
     "dias_sem_venda_str": "15 dias",
     "idade_estoque": "",
     "dias_estoque": 0.0,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -209,9 +209,9 @@
     "unidade_rotulo": "Quilo",
     "curva": "A",
     "giro": "ALTO",
-    "estoque": -20.117,
-    "estoque_raw": -20.117,
-    "estoque_formatado": "-20,117 kg",
+    "estoque": 0.0,
+    "estoque_raw": 0.0,
+    "estoque_formatado": "0,000 kg",
     "preco_venda": 8.98,
     "custo_liquido": 3.64,
     "margem_pdv": "55.5%",
@@ -222,7 +222,7 @@
     "dias_sem_venda_str": "Hoje (0 dias)",
     "idade_estoque": "0 Dias",
     "dias_estoque": 0.0,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -234,9 +234,9 @@
     "unidade_rotulo": "Quilo",
     "curva": "A",
     "giro": "ALTO",
-    "estoque": 264.162,
-    "estoque_raw": 264.162,
-    "estoque_formatado": "264,162 kg",
+    "estoque": 528.007,
+    "estoque_raw": 528.007,
+    "estoque_formatado": "528,007 kg",
     "preco_venda": 6.98,
     "custo_liquido": 3.3,
     "margem_pdv": "59.0%",
@@ -247,7 +247,7 @@
     "dias_sem_venda_str": "Hoje (0 dias)",
     "idade_estoque": "5 Dias",
     "dias_estoque": 13.2,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -259,9 +259,9 @@
     "unidade_rotulo": "Quilo",
     "curva": "A",
     "giro": "ALTO",
-    "estoque": 489.156,
-    "estoque_raw": 489.156,
-    "estoque_formatado": "489,156 kg",
+    "estoque": 406.508,
+    "estoque_raw": 406.508,
+    "estoque_formatado": "406,508 kg",
     "preco_venda": 16.9,
     "custo_liquido": 2.29,
     "margem_pdv": "57.2%",
@@ -272,7 +272,7 @@
     "dias_sem_venda_str": "16 dias",
     "idade_estoque": "",
     "dias_estoque": 0.0,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -284,9 +284,9 @@
     "unidade_rotulo": "Quilo",
     "curva": "A",
     "giro": "ALTO",
-    "estoque": 25.635,
-    "estoque_raw": 25.635,
-    "estoque_formatado": "25,635 kg",
+    "estoque": 24.675,
+    "estoque_raw": 24.675,
+    "estoque_formatado": "24,675 kg",
     "preco_venda": 8.98,
     "custo_liquido": 4.28,
     "margem_pdv": "54.4%",
@@ -297,7 +297,7 @@
     "dias_sem_venda_str": "Hoje (0 dias)",
     "idade_estoque": "15 Dias",
     "dias_estoque": 0.0,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -309,9 +309,9 @@
     "unidade_rotulo": "Quilo",
     "curva": "A",
     "giro": "ALTO",
-    "estoque": 319.72,
-    "estoque_raw": 319.72,
-    "estoque_formatado": "319,720 kg",
+    "estoque": 350.36,
+    "estoque_raw": 350.36,
+    "estoque_formatado": "350,360 kg",
     "preco_venda": 9.98,
     "custo_liquido": 4.0,
     "margem_pdv": "49.0%",
@@ -322,7 +322,7 @@
     "dias_sem_venda_str": "Hoje (0 dias)",
     "idade_estoque": "1 Dias",
     "dias_estoque": 3.7,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -334,9 +334,9 @@
     "unidade_rotulo": "Quilo",
     "curva": "B",
     "giro": "MEDIO",
-    "estoque": 119.965,
-    "estoque_raw": 119.965,
-    "estoque_formatado": "119,965 kg",
+    "estoque": 0.0,
+    "estoque_raw": 0.0,
+    "estoque_formatado": "0,000 kg",
     "preco_venda": 7.98,
     "custo_liquido": 4.42,
     "margem_pdv": "46.3%",
@@ -345,9 +345,9 @@
     "ult_compra_str": "23/10/2026 (1d)",
     "dias_sem_venda": 1,
     "dias_sem_venda_str": "1 dia",
-    "idade_estoque": "15 Dias",
+    "idade_estoque": "0 Dias",
     "dias_estoque": 0.0,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -359,9 +359,9 @@
     "unidade_rotulo": "Quilo",
     "curva": "B",
     "giro": "MEDIO",
-    "estoque": 12.706,
-    "estoque_raw": 12.706,
-    "estoque_formatado": "12,706 kg",
+    "estoque": 0.0,
+    "estoque_raw": 0.0,
+    "estoque_formatado": "0,000 kg",
     "preco_venda": 16.98,
     "custo_liquido": 10.15,
     "margem_pdv": "43.0%",
@@ -370,9 +370,9 @@
     "ult_compra_str": "23/10/2026 (1d)",
     "dias_sem_venda": 0,
     "dias_sem_venda_str": "Hoje (0 dias)",
-    "idade_estoque": "9 Dias",
-    "dias_estoque": 16.0,
-    "data_coleta": "2026-12-02"
+    "idade_estoque": "0 Dias",
+    "dias_estoque": 0.0,
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -384,9 +384,9 @@
     "unidade_rotulo": "Quilo",
     "curva": "A",
     "giro": "ALTO",
-    "estoque": 376.84,
-    "estoque_raw": 376.84,
-    "estoque_formatado": "376,840 kg",
+    "estoque": 442.095,
+    "estoque_raw": 442.095,
+    "estoque_formatado": "442,095 kg",
     "preco_venda": 7.18,
     "custo_liquido": 3.38,
     "margem_pdv": "49.0%",
@@ -397,7 +397,7 @@
     "dias_sem_venda_str": "Hoje (0 dias)",
     "idade_estoque": "5 Dias",
     "dias_estoque": 13.2,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -409,9 +409,9 @@
     "unidade_rotulo": "Quilo",
     "curva": "A",
     "giro": "ALTO",
-    "estoque": -0.505,
-    "estoque_raw": -0.505,
-    "estoque_formatado": "-0,505 kg",
+    "estoque": 0.0,
+    "estoque_raw": 0.0,
+    "estoque_formatado": "0,000 kg",
     "preco_venda": 16.23,
     "custo_liquido": 7.92,
     "margem_pdv": "42.7%",
@@ -422,7 +422,7 @@
     "dias_sem_venda_str": "Hoje (0 dias)",
     "idade_estoque": "0 Dias",
     "dias_estoque": 0.0,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -447,7 +447,7 @@
     "dias_sem_venda_str": "Hoje (0 dias)",
     "idade_estoque": "3 Dias",
     "dias_estoque": 0.0,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -459,9 +459,9 @@
     "unidade_rotulo": "Quilo",
     "curva": "A",
     "giro": "ALTO",
-    "estoque": 39.055,
-    "estoque_raw": 39.055,
-    "estoque_formatado": "39,055 kg",
+    "estoque": 21.05,
+    "estoque_raw": 21.05,
+    "estoque_formatado": "21,050 kg",
     "preco_venda": 12.23,
     "custo_liquido": 6.06,
     "margem_pdv": "54.9%",
@@ -472,7 +472,7 @@
     "dias_sem_venda_str": "Hoje (0 dias)",
     "idade_estoque": "0 Dias",
     "dias_estoque": 0.0,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -497,7 +497,7 @@
     "dias_sem_venda_str": "Hoje (0 dias)",
     "idade_estoque": "0 Dias",
     "dias_estoque": 0.0,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -522,7 +522,7 @@
     "dias_sem_venda_str": "Hoje (0 dias)",
     "idade_estoque": "0 Dias",
     "dias_estoque": 0.0,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -534,9 +534,9 @@
     "unidade_rotulo": "Bandeja",
     "curva": "B",
     "giro": "MEDIO",
-    "estoque": 38,
-    "estoque_raw": 38,
-    "estoque_formatado": "38 bdj",
+    "estoque": 0,
+    "estoque_raw": 0,
+    "estoque_formatado": "0 bdj",
     "preco_venda": 7.31,
     "custo_liquido": 4.26,
     "margem_pdv": "32.5%",
@@ -547,7 +547,7 @@
     "dias_sem_venda_str": "4 dias",
     "idade_estoque": "0 Dias",
     "dias_estoque": 0.0,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -572,7 +572,7 @@
     "dias_sem_venda_str": "Hoje (0 dias)",
     "idade_estoque": "0 Dias",
     "dias_estoque": 0.0,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -584,9 +584,9 @@
     "unidade_rotulo": "Quilo",
     "curva": "B",
     "giro": "MEDIO",
-    "estoque": 272.647,
-    "estoque_raw": 272.647,
-    "estoque_formatado": "272,647 kg",
+    "estoque": 0.0,
+    "estoque_raw": 0.0,
+    "estoque_formatado": "0,000 kg",
     "preco_venda": 4.62,
     "custo_liquido": 1.62,
     "margem_pdv": "45.4%",
@@ -597,7 +597,7 @@
     "dias_sem_venda_str": "6 dias",
     "idade_estoque": "0 Dias",
     "dias_estoque": 0.0,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -609,9 +609,9 @@
     "unidade_rotulo": "Quilo",
     "curva": "B",
     "giro": "MEDIO",
-    "estoque": 55.64,
-    "estoque_raw": 55.64,
-    "estoque_formatado": "55,640 kg",
+    "estoque": 0.0,
+    "estoque_raw": 0.0,
+    "estoque_formatado": "0,000 kg",
     "preco_venda": 4.23,
     "custo_liquido": 1.66,
     "margem_pdv": "67.4%",
@@ -620,9 +620,9 @@
     "ult_compra_str": "23/10/2026 (1d)",
     "dias_sem_venda": 0,
     "dias_sem_venda_str": "Hoje (0 dias)",
-    "idade_estoque": "3 Dias",
-    "dias_estoque": 3.4,
-    "data_coleta": "2026-12-02"
+    "idade_estoque": "0 Dias",
+    "dias_estoque": 0.0,
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -634,9 +634,9 @@
     "unidade_rotulo": "Bandeja",
     "curva": "A",
     "giro": "ALTO",
-    "estoque": -8,
-    "estoque_raw": -8,
-    "estoque_formatado": "-8 bdj",
+    "estoque": 0,
+    "estoque_raw": 0,
+    "estoque_formatado": "0 bdj",
     "preco_venda": 10.98,
     "custo_liquido": 9.67,
     "margem_pdv": "59.0%",
@@ -647,7 +647,7 @@
     "dias_sem_venda_str": "Hoje (0 dias)",
     "idade_estoque": "0 Dias",
     "dias_estoque": 0.0,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -659,9 +659,9 @@
     "unidade_rotulo": "Quilo",
     "curva": "B",
     "giro": "MEDIO",
-    "estoque": -2.55,
-    "estoque_raw": -2.55,
-    "estoque_formatado": "-2,550 kg",
+    "estoque": 0.0,
+    "estoque_raw": 0.0,
+    "estoque_formatado": "0,000 kg",
     "preco_venda": 34.9,
     "custo_liquido": 2.86,
     "margem_pdv": "55.5%",
@@ -672,7 +672,7 @@
     "dias_sem_venda_str": "24 dias",
     "idade_estoque": "0 Dias",
     "dias_estoque": 0.0,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -684,9 +684,9 @@
     "unidade_rotulo": "Quilo",
     "curva": "A",
     "giro": "ALTO",
-    "estoque": 48.69,
-    "estoque_raw": 48.69,
-    "estoque_formatado": "48,690 kg",
+    "estoque": 21.755,
+    "estoque_raw": 21.755,
+    "estoque_formatado": "21,755 kg",
     "preco_venda": 4.98,
     "custo_liquido": 2.45,
     "margem_pdv": "67.0%",
@@ -697,7 +697,7 @@
     "dias_sem_venda_str": "Hoje (0 dias)",
     "idade_estoque": "167 Dias",
     "dias_estoque": 0.9,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -709,9 +709,9 @@
     "unidade_rotulo": "Unidade",
     "curva": "B",
     "giro": "MEDIO",
-    "estoque": 4,
-    "estoque_raw": 4,
-    "estoque_formatado": "4 un",
+    "estoque": 0,
+    "estoque_raw": 0,
+    "estoque_formatado": "0 un",
     "preco_venda": 12.98,
     "custo_liquido": 3.55,
     "margem_pdv": "55.5%",
@@ -720,9 +720,9 @@
     "ult_compra_str": "28/07/2025 (453d)",
     "dias_sem_venda": 0,
     "dias_sem_venda_str": "Hoje (0 dias)",
-    "idade_estoque": "3 Dias",
-    "dias_estoque": 9.3,
-    "data_coleta": "2026-12-02"
+    "idade_estoque": "0 Dias",
+    "dias_estoque": 0.0,
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -734,9 +734,9 @@
     "unidade_rotulo": "Bandeja",
     "curva": "C",
     "giro": "BAIXO",
-    "estoque": 32,
-    "estoque_raw": 32,
-    "estoque_formatado": "32 bdj",
+    "estoque": 0,
+    "estoque_raw": 0,
+    "estoque_formatado": "0 bdj",
     "preco_venda": 4.98,
     "custo_liquido": 6.3,
     "margem_pdv": "72.4%",
@@ -745,9 +745,9 @@
     "ult_compra_str": "22/10/2026 (2d)",
     "dias_sem_venda": 0,
     "dias_sem_venda_str": "Hoje (0 dias)",
-    "idade_estoque": "8 Dias",
+    "idade_estoque": "0 Dias",
     "dias_estoque": 0.0,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -759,9 +759,9 @@
     "unidade_rotulo": "Unidade",
     "curva": "B",
     "giro": "MEDIO",
-    "estoque": 32,
-    "estoque_raw": 32,
-    "estoque_formatado": "32 un",
+    "estoque": 0,
+    "estoque_raw": 0,
+    "estoque_formatado": "0 un",
     "preco_venda": 10.98,
     "custo_liquido": 2.75,
     "margem_pdv": "11.7%",
@@ -772,7 +772,7 @@
     "dias_sem_venda_str": "Hoje (0 dias)",
     "idade_estoque": "0 Dias",
     "dias_estoque": 0.0,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -784,9 +784,9 @@
     "unidade_rotulo": "Unidade",
     "curva": "B",
     "giro": "MEDIO",
-    "estoque": 54,
-    "estoque_raw": 54,
-    "estoque_formatado": "54 un",
+    "estoque": 0,
+    "estoque_raw": 0,
+    "estoque_formatado": "0 un",
     "preco_venda": 12.98,
     "custo_liquido": 5.52,
     "margem_pdv": "57.6%",
@@ -795,9 +795,9 @@
     "ult_compra_str": "20/10/2026 (4d)",
     "dias_sem_venda": 0,
     "dias_sem_venda_str": "Hoje (0 dias)",
-    "idade_estoque": "1 Dias",
+    "idade_estoque": "0 Dias",
     "dias_estoque": 0.0,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -809,9 +809,9 @@
     "unidade_rotulo": "Unidade",
     "curva": "B",
     "giro": "MEDIO",
-    "estoque": 49,
-    "estoque_raw": 49,
-    "estoque_formatado": "49 un",
+    "estoque": 0,
+    "estoque_raw": 0,
+    "estoque_formatado": "0 un",
     "preco_venda": 9.99,
     "custo_liquido": 3.23,
     "margem_pdv": "52.8%",
@@ -822,7 +822,7 @@
     "dias_sem_venda_str": "Hoje (0 dias)",
     "idade_estoque": "0 Dias",
     "dias_estoque": 0.0,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -847,7 +847,7 @@
     "dias_sem_venda_str": "7 dias",
     "idade_estoque": "0 Dias",
     "dias_estoque": 0.0,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -872,7 +872,7 @@
     "dias_sem_venda_str": "19 dias",
     "idade_estoque": "0 Dias",
     "dias_estoque": 0.0,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -884,9 +884,9 @@
     "unidade_rotulo": "Quilo",
     "curva": "A",
     "giro": "ALTO",
-    "estoque": 470.978,
-    "estoque_raw": 470.978,
-    "estoque_formatado": "470,978 kg",
+    "estoque": 406.018,
+    "estoque_raw": 406.018,
+    "estoque_formatado": "406,018 kg",
     "preco_venda": 21.9,
     "custo_liquido": 7.47,
     "margem_pdv": "55.0%",
@@ -897,7 +897,7 @@
     "dias_sem_venda_str": "9 dias",
     "idade_estoque": "8 Dias",
     "dias_estoque": 0.0,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -922,7 +922,7 @@
     "dias_sem_venda_str": "Hoje (0 dias)",
     "idade_estoque": "0 Dias",
     "dias_estoque": 0.0,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -934,9 +934,9 @@
     "unidade_rotulo": "Quilo",
     "curva": "A",
     "giro": "ALTO",
-    "estoque": 48.76,
-    "estoque_raw": 48.76,
-    "estoque_formatado": "48,760 kg",
+    "estoque": 34.645,
+    "estoque_raw": 34.645,
+    "estoque_formatado": "34,645 kg",
     "preco_venda": 13.38,
     "custo_liquido": 6.79,
     "margem_pdv": "40.9%",
@@ -947,7 +947,7 @@
     "dias_sem_venda_str": "Hoje (0 dias)",
     "idade_estoque": "4 Dias",
     "dias_estoque": 0.2,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -972,7 +972,7 @@
     "dias_sem_venda_str": "14 dias",
     "idade_estoque": "0 Dias",
     "dias_estoque": 0.0,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -984,9 +984,9 @@
     "unidade_rotulo": "Unidade",
     "curva": "B",
     "giro": "MEDIO",
-    "estoque": 132,
-    "estoque_raw": 132,
-    "estoque_formatado": "132 un",
+    "estoque": 10,
+    "estoque_raw": 10,
+    "estoque_formatado": "10 un",
     "preco_venda": 9.9,
     "custo_liquido": 3.55,
     "margem_pdv": "60.6%",
@@ -997,7 +997,7 @@
     "dias_sem_venda_str": "674 dias",
     "idade_estoque": "2 Dias",
     "dias_estoque": 1.5,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -1022,7 +1022,7 @@
     "dias_sem_venda_str": "Hoje (0 dias)",
     "idade_estoque": "0 Dias",
     "dias_estoque": 0.0,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -1047,7 +1047,7 @@
     "dias_sem_venda_str": "50 dias",
     "idade_estoque": "0 Dias",
     "dias_estoque": 0.0,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -1059,9 +1059,9 @@
     "unidade_rotulo": "Quilo",
     "curva": "A",
     "giro": "ALTO",
-    "estoque": 42.015,
-    "estoque_raw": 42.015,
-    "estoque_formatado": "42,015 kg",
+    "estoque": 38.02,
+    "estoque_raw": 38.02,
+    "estoque_formatado": "38,020 kg",
     "preco_venda": 12.98,
     "custo_liquido": 4.31,
     "margem_pdv": "61.4%",
@@ -1072,7 +1072,7 @@
     "dias_sem_venda_str": "Hoje (0 dias)",
     "idade_estoque": "4 Dias",
     "dias_estoque": 8.9,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -1084,9 +1084,9 @@
     "unidade_rotulo": "Unidade",
     "curva": "B",
     "giro": "MEDIO",
-    "estoque": 303,
-    "estoque_raw": 303,
-    "estoque_formatado": "303 un",
+    "estoque": 0,
+    "estoque_raw": 0,
+    "estoque_formatado": "0 un",
     "preco_venda": 4.98,
     "custo_liquido": 1.99,
     "margem_pdv": "49.8%",
@@ -1095,9 +1095,9 @@
     "ult_compra_str": "22/10/2026 (2d)",
     "dias_sem_venda": 0,
     "dias_sem_venda_str": "Hoje (0 dias)",
-    "idade_estoque": "4 Dias",
-    "dias_estoque": 8.9,
-    "data_coleta": "2026-12-02"
+    "idade_estoque": "0 Dias",
+    "dias_estoque": 0.0,
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -1109,9 +1109,9 @@
     "unidade_rotulo": "Quilo",
     "curva": "A",
     "giro": "ALTO",
-    "estoque": 47.338,
-    "estoque_raw": 47.338,
-    "estoque_formatado": "47,338 kg",
+    "estoque": 6.36,
+    "estoque_raw": 6.36,
+    "estoque_formatado": "6,360 kg",
     "preco_venda": 4.98,
     "custo_liquido": 2.53,
     "margem_pdv": "60.1%",
@@ -1122,7 +1122,7 @@
     "dias_sem_venda_str": "Hoje (0 dias)",
     "idade_estoque": "1 Dias",
     "dias_estoque": 4.2,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -1134,9 +1134,9 @@
     "unidade_rotulo": "Quilo",
     "curva": "A",
     "giro": "ALTO",
-    "estoque": 52.576,
-    "estoque_raw": 52.576,
-    "estoque_formatado": "52,576 kg",
+    "estoque": 148.491,
+    "estoque_raw": 148.491,
+    "estoque_formatado": "148,491 kg",
     "preco_venda": 19.9,
     "custo_liquido": 2.36,
     "margem_pdv": "38.1%",
@@ -1147,7 +1147,7 @@
     "dias_sem_venda_str": "68 dias",
     "idade_estoque": "3 Dias",
     "dias_estoque": 3.7,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -1172,7 +1172,7 @@
     "dias_sem_venda_str": "26 dias",
     "idade_estoque": "0 Dias",
     "dias_estoque": 0.0,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -1184,9 +1184,9 @@
     "unidade_rotulo": "Unidade",
     "curva": "C",
     "giro": "BAIXO",
-    "estoque": 11,
-    "estoque_raw": 11,
-    "estoque_formatado": "11 un",
+    "estoque": 0,
+    "estoque_raw": 0,
+    "estoque_formatado": "0 un",
     "preco_venda": 159.0,
     "custo_liquido": 35.13,
     "margem_pdv": "77.9%",
@@ -1195,9 +1195,9 @@
     "ult_compra_str": "16/10/2026 (9d)",
     "dias_sem_venda": 1,
     "dias_sem_venda_str": "1 dia",
-    "idade_estoque": "8 Dias",
-    "dias_estoque": 39.1,
-    "data_coleta": "2026-12-02"
+    "idade_estoque": "0 Dias",
+    "dias_estoque": 0.0,
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -1222,7 +1222,7 @@
     "dias_sem_venda_str": "1 dia",
     "idade_estoque": "0 Dias",
     "dias_estoque": 0.0,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -1247,7 +1247,7 @@
     "dias_sem_venda_str": "3 dias",
     "idade_estoque": "0 Dias",
     "dias_estoque": 0.0,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -1272,7 +1272,7 @@
     "dias_sem_venda_str": "Hoje (0 dias)",
     "idade_estoque": "0 Dias",
     "dias_estoque": 0.0,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -1284,9 +1284,9 @@
     "unidade_rotulo": "Bandeja",
     "curva": "B",
     "giro": "MEDIO",
-    "estoque": -9,
-    "estoque_raw": -9,
-    "estoque_formatado": "-9 bdj",
+    "estoque": 20,
+    "estoque_raw": 20,
+    "estoque_formatado": "20 bdj",
     "preco_venda": 10.98,
     "custo_liquido": 3.25,
     "margem_pdv": "57.1%",
@@ -1295,9 +1295,9 @@
     "ult_compra_str": "19/10/2026 (5d)",
     "dias_sem_venda": 0,
     "dias_sem_venda_str": "Hoje (0 dias)",
-    "idade_estoque": "0 Dias",
-    "dias_estoque": 0.0,
-    "data_coleta": "2026-12-02"
+    "idade_estoque": "3 Dias",
+    "dias_estoque": 5.7,
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -1309,9 +1309,9 @@
     "unidade_rotulo": "Quilo",
     "curva": "A",
     "giro": "ALTO",
-    "estoque": 22.94,
-    "estoque_raw": 22.94,
-    "estoque_formatado": "22,940 kg",
+    "estoque": 5.745,
+    "estoque_raw": 5.745,
+    "estoque_formatado": "5,745 kg",
     "preco_venda": 4.98,
     "custo_liquido": 1.69,
     "margem_pdv": "65.9%",
@@ -1322,7 +1322,7 @@
     "dias_sem_venda_str": "Hoje (0 dias)",
     "idade_estoque": "0 Dias",
     "dias_estoque": 0.0,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -1347,7 +1347,7 @@
     "dias_sem_venda_str": "Hoje (0 dias)",
     "idade_estoque": "0 Dias",
     "dias_estoque": 0.0,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -1372,7 +1372,7 @@
     "dias_sem_venda_str": "Hoje (0 dias)",
     "idade_estoque": "0 Dias",
     "dias_estoque": 0.0,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -1384,9 +1384,9 @@
     "unidade_rotulo": "Unidade",
     "curva": "B",
     "giro": "MEDIO",
-    "estoque": 159,
-    "estoque_raw": 159,
-    "estoque_formatado": "159 un",
+    "estoque": 16,
+    "estoque_raw": 16,
+    "estoque_formatado": "16 un",
     "preco_venda": 4.59,
     "custo_liquido": 1.9,
     "margem_pdv": "45.5%",
@@ -1397,7 +1397,7 @@
     "dias_sem_venda_str": "8 dias",
     "idade_estoque": "17 Dias",
     "dias_estoque": 1.4,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -1422,7 +1422,7 @@
     "dias_sem_venda_str": "2 dias",
     "idade_estoque": "0 Dias",
     "dias_estoque": 0.0,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -1434,9 +1434,9 @@
     "unidade_rotulo": "Bandeja",
     "curva": "B",
     "giro": "MEDIO",
-    "estoque": 276,
-    "estoque_raw": 276,
-    "estoque_formatado": "276 bdj",
+    "estoque": 0,
+    "estoque_raw": 0,
+    "estoque_formatado": "0 bdj",
     "preco_venda": 15.98,
     "custo_liquido": 10.51,
     "margem_pdv": "57.6%",
@@ -1445,9 +1445,9 @@
     "ult_compra_str": "19/10/2026 (5d)",
     "dias_sem_venda": 0,
     "dias_sem_venda_str": "Hoje (0 dias)",
-    "idade_estoque": "1 Dias",
-    "dias_estoque": 2.1,
-    "data_coleta": "2026-12-02"
+    "idade_estoque": "0 Dias",
+    "dias_estoque": 0.0,
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -1472,7 +1472,7 @@
     "dias_sem_venda_str": "Hoje (0 dias)",
     "idade_estoque": "0 Dias",
     "dias_estoque": 0.0,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -1484,9 +1484,9 @@
     "unidade_rotulo": "Quilo",
     "curva": "B",
     "giro": "MEDIO",
-    "estoque": 11.11,
-    "estoque_raw": 11.11,
-    "estoque_formatado": "11,110 kg",
+    "estoque": 0.0,
+    "estoque_raw": 0.0,
+    "estoque_formatado": "0,000 kg",
     "preco_venda": 15.98,
     "custo_liquido": 18.16,
     "margem_pdv": "57.6%",
@@ -1495,9 +1495,9 @@
     "ult_compra_str": "19/10/2026 (5d)",
     "dias_sem_venda": 0,
     "dias_sem_venda_str": "Hoje (0 dias)",
-    "idade_estoque": "8 Dias",
-    "dias_estoque": 14.0,
-    "data_coleta": "2026-12-02"
+    "idade_estoque": "0 Dias",
+    "dias_estoque": 0.0,
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -1509,9 +1509,9 @@
     "unidade_rotulo": "Bandeja",
     "curva": "B",
     "giro": "MEDIO",
-    "estoque": 7,
-    "estoque_raw": 7,
-    "estoque_formatado": "7 bdj",
+    "estoque": 0,
+    "estoque_raw": 0,
+    "estoque_formatado": "0 bdj",
     "preco_venda": 15.98,
     "custo_liquido": 18.41,
     "margem_pdv": "57.6%",
@@ -1520,9 +1520,9 @@
     "ult_compra_str": "19/10/2026 (5d)",
     "dias_sem_venda": 0,
     "dias_sem_venda_str": "Hoje (0 dias)",
-    "idade_estoque": "7 Dias",
-    "dias_estoque": 7.2,
-    "data_coleta": "2026-12-02"
+    "idade_estoque": "0 Dias",
+    "dias_estoque": 0.0,
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -1547,7 +1547,7 @@
     "dias_sem_venda_str": "90 dias",
     "idade_estoque": "0 Dias",
     "dias_estoque": 0.0,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -1559,9 +1559,9 @@
     "unidade_rotulo": "Quilo",
     "curva": "C",
     "giro": "BAIXO",
-    "estoque": 1.675,
-    "estoque_raw": 1.675,
-    "estoque_formatado": "1,675 kg",
+    "estoque": 0.0,
+    "estoque_raw": 0.0,
+    "estoque_formatado": "0,000 kg",
     "preco_venda": 4.98,
     "custo_liquido": 15.24,
     "margem_pdv": "41.4%",
@@ -1570,9 +1570,9 @@
     "ult_compra_str": "23/10/2026 (1d)",
     "dias_sem_venda": 0,
     "dias_sem_venda_str": "Hoje (0 dias)",
-    "idade_estoque": "71 Dias",
-    "dias_estoque": 14.4,
-    "data_coleta": "2026-12-02"
+    "idade_estoque": "0 Dias",
+    "dias_estoque": 0.0,
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -1597,7 +1597,7 @@
     "dias_sem_venda_str": "Sem Venda",
     "idade_estoque": "0 Dias",
     "dias_estoque": 0.0,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -1609,9 +1609,9 @@
     "unidade_rotulo": "Quilo",
     "curva": "A",
     "giro": "ALTO",
-    "estoque": 22.155,
-    "estoque_raw": 22.155,
-    "estoque_formatado": "22,155 kg",
+    "estoque": 73.31,
+    "estoque_raw": 73.31,
+    "estoque_formatado": "73,310 kg",
     "preco_venda": 15.73,
     "custo_liquido": 7.19,
     "margem_pdv": "67.9%",
@@ -1622,7 +1622,7 @@
     "dias_sem_venda_str": "Hoje (0 dias)",
     "idade_estoque": "18 Dias",
     "dias_estoque": 50.0,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -1647,7 +1647,7 @@
     "dias_sem_venda_str": "2 dias",
     "idade_estoque": "0 Dias",
     "dias_estoque": 0.0,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -1672,7 +1672,7 @@
     "dias_sem_venda_str": "Hoje (0 dias)",
     "idade_estoque": "0 Dias",
     "dias_estoque": 0.0,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -1697,7 +1697,7 @@
     "dias_sem_venda_str": "Hoje (0 dias)",
     "idade_estoque": "0 Dias",
     "dias_estoque": 0.0,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -1709,9 +1709,9 @@
     "unidade_rotulo": "Quilo",
     "curva": "A",
     "giro": "ALTO",
-    "estoque": 16.235,
-    "estoque_raw": 16.235,
-    "estoque_formatado": "16,235 kg",
+    "estoque": 28.175,
+    "estoque_raw": 28.175,
+    "estoque_formatado": "28,175 kg",
     "preco_venda": 39.9,
     "custo_liquido": 3.59,
     "margem_pdv": "53.2%",
@@ -1722,7 +1722,7 @@
     "dias_sem_venda_str": "8 dias",
     "idade_estoque": "3 Dias",
     "dias_estoque": 3.0,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -1747,7 +1747,7 @@
     "dias_sem_venda_str": "Hoje (0 dias)",
     "idade_estoque": "0 Dias",
     "dias_estoque": 0.0,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -1759,9 +1759,9 @@
     "unidade_rotulo": "Unidade",
     "curva": "B",
     "giro": "MEDIO",
-    "estoque": 36,
-    "estoque_raw": 36,
-    "estoque_formatado": "36 un",
+    "estoque": 0,
+    "estoque_raw": 0,
+    "estoque_formatado": "0 un",
     "preco_venda": 11.98,
     "custo_liquido": 6.5,
     "margem_pdv": "45.7%",
@@ -1770,9 +1770,9 @@
     "ult_compra_str": "20/10/2026 (4d)",
     "dias_sem_venda": 0,
     "dias_sem_venda_str": "Hoje (0 dias)",
-    "idade_estoque": "28 Dias",
+    "idade_estoque": "0 Dias",
     "dias_estoque": 0.0,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -1784,9 +1784,9 @@
     "unidade_rotulo": "Bandeja",
     "curva": "B",
     "giro": "MEDIO",
-    "estoque": 26,
-    "estoque_raw": 26,
-    "estoque_formatado": "26 bdj",
+    "estoque": 75,
+    "estoque_raw": 75,
+    "estoque_formatado": "75 bdj",
     "preco_venda": 8.96,
     "custo_liquido": 4.36,
     "margem_pdv": "49.2%",
@@ -1797,7 +1797,7 @@
     "dias_sem_venda_str": "Hoje (0 dias)",
     "idade_estoque": "1 Dias",
     "dias_estoque": 1.6,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -1809,9 +1809,9 @@
     "unidade_rotulo": "Quilo",
     "curva": "A",
     "giro": "ALTO",
-    "estoque": 203.215,
-    "estoque_raw": 203.215,
-    "estoque_formatado": "203,215 kg",
+    "estoque": 418.015,
+    "estoque_raw": 418.015,
+    "estoque_formatado": "418,015 kg",
     "preco_venda": 11.98,
     "custo_liquido": 7.64,
     "margem_pdv": "44.3%",
@@ -1822,7 +1822,7 @@
     "dias_sem_venda_str": "Hoje (0 dias)",
     "idade_estoque": "1 Dias",
     "dias_estoque": 3.1,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -1847,7 +1847,7 @@
     "dias_sem_venda_str": "Hoje (0 dias)",
     "idade_estoque": "0 Dias",
     "dias_estoque": 0.0,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -1872,7 +1872,7 @@
     "dias_sem_venda_str": "19 dias",
     "idade_estoque": "3 Dias",
     "dias_estoque": 9.3,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -1884,9 +1884,9 @@
     "unidade_rotulo": "Unidade",
     "curva": "B",
     "giro": "MEDIO",
-    "estoque": 3,
-    "estoque_raw": 3,
-    "estoque_formatado": "3 un",
+    "estoque": 0,
+    "estoque_raw": 0,
+    "estoque_formatado": "0 un",
     "preco_venda": 12.98,
     "custo_liquido": 5.84,
     "margem_pdv": "64.1%",
@@ -1895,9 +1895,9 @@
     "ult_compra_str": "24/10/2026 (0d)",
     "dias_sem_venda": 0,
     "dias_sem_venda_str": "Hoje (0 dias)",
-    "idade_estoque": "10 Dias",
-    "dias_estoque": 33.3,
-    "data_coleta": "2026-12-02"
+    "idade_estoque": "0 Dias",
+    "dias_estoque": 0.0,
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -1922,7 +1922,7 @@
     "dias_sem_venda_str": "17 dias",
     "idade_estoque": "29 Dias",
     "dias_estoque": 83.0,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -1934,9 +1934,9 @@
     "unidade_rotulo": "Bandeja",
     "curva": "C",
     "giro": "BAIXO",
-    "estoque": 6,
-    "estoque_raw": 6,
-    "estoque_formatado": "6 bdj",
+    "estoque": 0,
+    "estoque_raw": 0,
+    "estoque_formatado": "0 bdj",
     "preco_venda": 12.98,
     "custo_liquido": 4.61,
     "margem_pdv": "61.5%",
@@ -1945,9 +1945,9 @@
     "ult_compra_str": "21/10/2026 (3d)",
     "dias_sem_venda": 2,
     "dias_sem_venda_str": "2 dias",
-    "idade_estoque": "35 Dias",
-    "dias_estoque": 10.0,
-    "data_coleta": "2026-12-02"
+    "idade_estoque": "0 Dias",
+    "dias_estoque": 0.0,
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -1959,9 +1959,9 @@
     "unidade_rotulo": "Bandeja",
     "curva": "C",
     "giro": "BAIXO",
-    "estoque": 8,
-    "estoque_raw": 8,
-    "estoque_formatado": "8 bdj",
+    "estoque": 0,
+    "estoque_raw": 0,
+    "estoque_formatado": "0 bdj",
     "preco_venda": 12.98,
     "custo_liquido": 4.69,
     "margem_pdv": "64.7%",
@@ -1970,9 +1970,9 @@
     "ult_compra_str": "19/09/2026 (35d)",
     "dias_sem_venda": 0,
     "dias_sem_venda_str": "Hoje (0 dias)",
-    "idade_estoque": "35 Dias",
-    "dias_estoque": 10.0,
-    "data_coleta": "2026-12-02"
+    "idade_estoque": "0 Dias",
+    "dias_estoque": 0.0,
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -1997,7 +1997,7 @@
     "dias_sem_venda_str": "Hoje (0 dias)",
     "idade_estoque": "0 Dias",
     "dias_estoque": 0.0,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -2009,9 +2009,9 @@
     "unidade_rotulo": "Unidade",
     "curva": "B",
     "giro": "MEDIO",
-    "estoque": 3,
-    "estoque_raw": 3,
-    "estoque_formatado": "3 un",
+    "estoque": 0,
+    "estoque_raw": 0,
+    "estoque_formatado": "0 un",
     "preco_venda": 12.98,
     "custo_liquido": 4.52,
     "margem_pdv": "68.7%",
@@ -2020,9 +2020,9 @@
     "ult_compra_str": "23/10/2026 (1d)",
     "dias_sem_venda": 7,
     "dias_sem_venda_str": "7 dias",
-    "idade_estoque": "4 Dias",
-    "dias_estoque": 12.8,
-    "data_coleta": "2026-12-02"
+    "idade_estoque": "0 Dias",
+    "dias_estoque": 0.0,
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -2047,7 +2047,7 @@
     "dias_sem_venda_str": "Hoje (0 dias)",
     "idade_estoque": "0 Dias",
     "dias_estoque": 0.0,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -2072,7 +2072,7 @@
     "dias_sem_venda_str": "Hoje (0 dias)",
     "idade_estoque": "2 Dias",
     "dias_estoque": 4.5,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -2084,9 +2084,9 @@
     "unidade_rotulo": "Quilo",
     "curva": "A",
     "giro": "ALTO",
-    "estoque": 60.685,
-    "estoque_raw": 60.685,
-    "estoque_formatado": "60,685 kg",
+    "estoque": 51.215,
+    "estoque_raw": 51.215,
+    "estoque_formatado": "51,215 kg",
     "preco_venda": 12.98,
     "custo_liquido": 4.06,
     "margem_pdv": "63.4%",
@@ -2097,7 +2097,7 @@
     "dias_sem_venda_str": "2 dias",
     "idade_estoque": "4 Dias",
     "dias_estoque": 11.1,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -2122,7 +2122,7 @@
     "dias_sem_venda_str": "Hoje (0 dias)",
     "idade_estoque": "0 Dias",
     "dias_estoque": 0.0,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -2134,9 +2134,9 @@
     "unidade_rotulo": "Quilo",
     "curva": "B",
     "giro": "MEDIO",
-    "estoque": 262.485,
-    "estoque_raw": 262.485,
-    "estoque_formatado": "262,485 kg",
+    "estoque": 0.0,
+    "estoque_raw": 0.0,
+    "estoque_formatado": "0,000 kg",
     "preco_venda": 3.98,
     "custo_liquido": 5.66,
     "margem_pdv": "63.6%",
@@ -2145,9 +2145,9 @@
     "ult_compra_str": "27/07/2026 (89d)",
     "dias_sem_venda": 125,
     "dias_sem_venda_str": "125 dias",
-    "idade_estoque": "1 Dias",
-    "dias_estoque": 4.6,
-    "data_coleta": "2026-12-02"
+    "idade_estoque": "0 Dias",
+    "dias_estoque": 0.0,
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -2159,9 +2159,9 @@
     "unidade_rotulo": "Maço",
     "curva": "B",
     "giro": "MEDIO",
-    "estoque": 6,
-    "estoque_raw": 6,
-    "estoque_formatado": "6 mc",
+    "estoque": 0,
+    "estoque_raw": 0,
+    "estoque_formatado": "0 mc",
     "preco_venda": 6.98,
     "custo_liquido": 2.75,
     "margem_pdv": "48.3%",
@@ -2170,9 +2170,9 @@
     "ult_compra_str": "23/10/2026 (1d)",
     "dias_sem_venda": 0,
     "dias_sem_venda_str": "Hoje (0 dias)",
-    "idade_estoque": "3 Dias",
-    "dias_estoque": 6.9,
-    "data_coleta": "2026-12-02"
+    "idade_estoque": "0 Dias",
+    "dias_estoque": 0.0,
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -2197,7 +2197,7 @@
     "dias_sem_venda_str": "Hoje (0 dias)",
     "idade_estoque": "0 Dias",
     "dias_estoque": 0.0,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -2209,9 +2209,9 @@
     "unidade_rotulo": "Quilo",
     "curva": "B",
     "giro": "MEDIO",
-    "estoque": 31.0,
-    "estoque_raw": 31.0,
-    "estoque_formatado": "31,000 kg",
+    "estoque": 29.375,
+    "estoque_raw": 29.375,
+    "estoque_formatado": "29,375 kg",
     "preco_venda": 22.47,
     "custo_liquido": 14.89,
     "margem_pdv": "55.2%",
@@ -2222,7 +2222,7 @@
     "dias_sem_venda_str": "405 dias",
     "idade_estoque": "8 Dias",
     "dias_estoque": 3.9,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -2234,9 +2234,9 @@
     "unidade_rotulo": "Bandeja",
     "curva": "C",
     "giro": "BAIXO",
-    "estoque": 38,
-    "estoque_raw": 38,
-    "estoque_formatado": "38 bdj",
+    "estoque": 0,
+    "estoque_raw": 0,
+    "estoque_formatado": "0 bdj",
     "preco_venda": 12.98,
     "custo_liquido": 4.76,
     "margem_pdv": "63.8%",
@@ -2245,9 +2245,9 @@
     "ult_compra_str": "19/09/2026 (35d)",
     "dias_sem_venda": 2,
     "dias_sem_venda_str": "2 dias",
-    "idade_estoque": "24 Dias",
-    "dias_estoque": 30.8,
-    "data_coleta": "2026-12-02"
+    "idade_estoque": "0 Dias",
+    "dias_estoque": 0.0,
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -2259,9 +2259,9 @@
     "unidade_rotulo": "Bandeja",
     "curva": "C",
     "giro": "BAIXO",
-    "estoque": 57,
-    "estoque_raw": 57,
-    "estoque_formatado": "57 bdj",
+    "estoque": 56,
+    "estoque_raw": 56,
+    "estoque_formatado": "56 bdj",
     "preco_venda": 12.98,
     "custo_liquido": 4.92,
     "margem_pdv": "63.2%",
@@ -2272,7 +2272,7 @@
     "dias_sem_venda_str": "9 dias",
     "idade_estoque": "24 Dias",
     "dias_estoque": 30.8,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -2284,9 +2284,9 @@
     "unidade_rotulo": "Unidade",
     "curva": "C",
     "giro": "BAIXO",
-    "estoque": 11,
-    "estoque_raw": 11,
-    "estoque_formatado": "11 un",
+    "estoque": 0,
+    "estoque_raw": 0,
+    "estoque_formatado": "0 un",
     "preco_venda": 12.98,
     "custo_liquido": 2.57,
     "margem_pdv": "69.7%",
@@ -2295,9 +2295,9 @@
     "ult_compra_str": "22/10/2026 (2d)",
     "dias_sem_venda": 0,
     "dias_sem_venda_str": "Hoje (0 dias)",
-    "idade_estoque": "24 Dias",
-    "dias_estoque": 34.4,
-    "data_coleta": "2026-12-02"
+    "idade_estoque": "0 Dias",
+    "dias_estoque": 0.0,
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -2309,9 +2309,9 @@
     "unidade_rotulo": "Unidade",
     "curva": "B",
     "giro": "MEDIO",
-    "estoque": 24,
-    "estoque_raw": 24,
-    "estoque_formatado": "24 un",
+    "estoque": 13,
+    "estoque_raw": 13,
+    "estoque_formatado": "13 un",
     "preco_venda": 3.98,
     "custo_liquido": 3.0,
     "margem_pdv": "59.6%",
@@ -2322,7 +2322,7 @@
     "dias_sem_venda_str": "16 dias",
     "idade_estoque": "29 Dias",
     "dias_estoque": 20.2,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -2347,7 +2347,7 @@
     "dias_sem_venda_str": "405 dias",
     "idade_estoque": "0 Dias",
     "dias_estoque": 0.0,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -2372,7 +2372,7 @@
     "dias_sem_venda_str": "Hoje (0 dias)",
     "idade_estoque": "0 Dias",
     "dias_estoque": 0.0,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -2384,9 +2384,9 @@
     "unidade_rotulo": "Bandeja",
     "curva": "C",
     "giro": "BAIXO",
-    "estoque": 26,
-    "estoque_raw": 26,
-    "estoque_formatado": "26 bdj",
+    "estoque": 0,
+    "estoque_raw": 0,
+    "estoque_formatado": "0 bdj",
     "preco_venda": 11.9,
     "custo_liquido": 5.81,
     "margem_pdv": "51.4%",
@@ -2396,8 +2396,8 @@
     "dias_sem_venda": 0,
     "dias_sem_venda_str": "Hoje (0 dias)",
     "idade_estoque": "0 Dias",
-    "dias_estoque": 2.4,
-    "data_coleta": "2026-12-02"
+    "dias_estoque": 0.0,
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -2409,9 +2409,9 @@
     "unidade_rotulo": "Quilo",
     "curva": "A",
     "giro": "ALTO",
-    "estoque": 122.61,
-    "estoque_raw": 122.61,
-    "estoque_formatado": "122,610 kg",
+    "estoque": 48.135,
+    "estoque_raw": 48.135,
+    "estoque_formatado": "48,135 kg",
     "preco_venda": 9.98,
     "custo_liquido": 9.28,
     "margem_pdv": "51.4%",
@@ -2422,7 +2422,7 @@
     "dias_sem_venda_str": "Hoje (0 dias)",
     "idade_estoque": "35 Dias",
     "dias_estoque": 16.3,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -2434,9 +2434,9 @@
     "unidade_rotulo": "Bandeja",
     "curva": "C",
     "giro": "BAIXO",
-    "estoque": 7,
-    "estoque_raw": 7,
-    "estoque_formatado": "7 bdj",
+    "estoque": 0,
+    "estoque_raw": 0,
+    "estoque_formatado": "0 bdj",
     "preco_venda": 5.48,
     "custo_liquido": 5.79,
     "margem_pdv": "49.8%",
@@ -2445,9 +2445,9 @@
     "ult_compra_str": "23/10/2026 (1d)",
     "dias_sem_venda": 0,
     "dias_sem_venda_str": "Hoje (0 dias)",
-    "idade_estoque": "4 Dias",
-    "dias_estoque": 4.0,
-    "data_coleta": "2026-12-02"
+    "idade_estoque": "0 Dias",
+    "dias_estoque": 0.0,
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -2472,7 +2472,7 @@
     "dias_sem_venda_str": "Hoje (0 dias)",
     "idade_estoque": "0 Dias",
     "dias_estoque": 0.0,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -2484,9 +2484,9 @@
     "unidade_rotulo": "Unidade",
     "curva": "B",
     "giro": "MEDIO",
-    "estoque": 13,
-    "estoque_raw": 13,
-    "estoque_formatado": "13 un",
+    "estoque": 5,
+    "estoque_raw": 5,
+    "estoque_formatado": "5 un",
     "preco_venda": 4.98,
     "custo_liquido": 2.17,
     "margem_pdv": "29.7%",
@@ -2497,7 +2497,7 @@
     "dias_sem_venda_str": "Hoje (0 dias)",
     "idade_estoque": "24 Dias",
     "dias_estoque": 67.9,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -2509,9 +2509,9 @@
     "unidade_rotulo": "Bandeja",
     "curva": "C",
     "giro": "BAIXO",
-    "estoque": 5,
-    "estoque_raw": 5,
-    "estoque_formatado": "5 bdj",
+    "estoque": 0,
+    "estoque_raw": 0,
+    "estoque_formatado": "0 bdj",
     "preco_venda": 14.98,
     "custo_liquido": 6.9,
     "margem_pdv": "39.8%",
@@ -2520,9 +2520,9 @@
     "ult_compra_str": "20/10/2026 (4d)",
     "dias_sem_venda": 0,
     "dias_sem_venda_str": "Hoje (0 dias)",
-    "idade_estoque": "8 Dias",
-    "dias_estoque": 18.5,
-    "data_coleta": "2026-12-02"
+    "idade_estoque": "0 Dias",
+    "dias_estoque": 0.0,
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -2547,7 +2547,7 @@
     "dias_sem_venda_str": "Hoje (0 dias)",
     "idade_estoque": "0 Dias",
     "dias_estoque": 0.0,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -2572,7 +2572,7 @@
     "dias_sem_venda_str": "Hoje (0 dias)",
     "idade_estoque": "15 Dias",
     "dias_estoque": 40.1,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -2584,9 +2584,9 @@
     "unidade_rotulo": "Quilo",
     "curva": "A",
     "giro": "ALTO",
-    "estoque": 331.485,
-    "estoque_raw": 331.485,
-    "estoque_formatado": "331,485 kg",
+    "estoque": 284.235,
+    "estoque_raw": 284.235,
+    "estoque_formatado": "284,235 kg",
     "preco_venda": 14.78,
     "custo_liquido": 8.03,
     "margem_pdv": "48.4%",
@@ -2597,7 +2597,7 @@
     "dias_sem_venda_str": "Hoje (0 dias)",
     "idade_estoque": "15 Dias",
     "dias_estoque": 40.1,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -2609,9 +2609,9 @@
     "unidade_rotulo": "Quilo",
     "curva": "A",
     "giro": "ALTO",
-    "estoque": 708.37,
-    "estoque_raw": 708.37,
-    "estoque_formatado": "708,370 kg",
+    "estoque": 547.31,
+    "estoque_raw": 547.31,
+    "estoque_formatado": "547,310 kg",
     "preco_venda": 14.98,
     "custo_liquido": 8.2,
     "margem_pdv": "48.5%",
@@ -2622,7 +2622,7 @@
     "dias_sem_venda_str": "Hoje (0 dias)",
     "idade_estoque": "8 Dias",
     "dias_estoque": 0.7,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -2634,9 +2634,9 @@
     "unidade_rotulo": "Quilo",
     "curva": "A",
     "giro": "ALTO",
-    "estoque": 18.75,
-    "estoque_raw": 18.75,
-    "estoque_formatado": "18,750 kg",
+    "estoque": 18.56,
+    "estoque_raw": 18.56,
+    "estoque_formatado": "18,560 kg",
     "preco_venda": 59.0,
     "custo_liquido": 9.79,
     "margem_pdv": "58.6%",
@@ -2647,7 +2647,7 @@
     "dias_sem_venda_str": "27 dias",
     "idade_estoque": "8 Dias",
     "dias_estoque": 0.7,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -2659,9 +2659,9 @@
     "unidade_rotulo": "Unidade",
     "curva": "B",
     "giro": "MEDIO",
-    "estoque": 3,
-    "estoque_raw": 3,
-    "estoque_formatado": "3 un",
+    "estoque": 1,
+    "estoque_raw": 1,
+    "estoque_formatado": "1 un",
     "preco_venda": 10.98,
     "custo_liquido": 3.53,
     "margem_pdv": "63.1%",
@@ -2672,7 +2672,7 @@
     "dias_sem_venda_str": "33 dias",
     "idade_estoque": "4 Dias",
     "dias_estoque": 19.0,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -2684,9 +2684,9 @@
     "unidade_rotulo": "Bandeja",
     "curva": "A",
     "giro": "ALTO",
-    "estoque": 52,
-    "estoque_raw": 52,
-    "estoque_formatado": "52 bdj",
+    "estoque": 0,
+    "estoque_raw": 0,
+    "estoque_formatado": "0 bdj",
     "preco_venda": 10.98,
     "custo_liquido": 5.75,
     "margem_pdv": "49.9%",
@@ -2697,7 +2697,7 @@
     "dias_sem_venda_str": "Hoje (0 dias)",
     "idade_estoque": "0 Dias",
     "dias_estoque": 0.0,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -2709,9 +2709,9 @@
     "unidade_rotulo": "Bandeja",
     "curva": "A",
     "giro": "ALTO",
-    "estoque": 124,
-    "estoque_raw": 124,
-    "estoque_formatado": "124 bdj",
+    "estoque": 0,
+    "estoque_raw": 0,
+    "estoque_formatado": "0 bdj",
     "preco_venda": 10.98,
     "custo_liquido": 5.39,
     "margem_pdv": "46.9%",
@@ -2720,9 +2720,9 @@
     "ult_compra_str": "23/10/2026 (1d)",
     "dias_sem_venda": 0,
     "dias_sem_venda_str": "Hoje (0 dias)",
-    "idade_estoque": "1 Dias",
-    "dias_estoque": 5.6,
-    "data_coleta": "2026-12-02"
+    "idade_estoque": "0 Dias",
+    "dias_estoque": 0.0,
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -2734,9 +2734,9 @@
     "unidade_rotulo": "Quilo",
     "curva": "A",
     "giro": "ALTO",
-    "estoque": 34.865,
-    "estoque_raw": 34.865,
-    "estoque_formatado": "34,865 kg",
+    "estoque": 0.0,
+    "estoque_raw": 0.0,
+    "estoque_formatado": "0,000 kg",
     "preco_venda": 16.67,
     "custo_liquido": 8.52,
     "margem_pdv": "32.9%",
@@ -2745,9 +2745,9 @@
     "ult_compra_str": "21/10/2026 (3d)",
     "dias_sem_venda": 0,
     "dias_sem_venda_str": "Hoje (0 dias)",
-    "idade_estoque": "105 Dias",
-    "dias_estoque": 2.2,
-    "data_coleta": "2026-12-02"
+    "idade_estoque": "0 Dias",
+    "dias_estoque": 0.0,
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -2759,9 +2759,9 @@
     "unidade_rotulo": "Bandeja",
     "curva": "B",
     "giro": "MEDIO",
-    "estoque": 87,
-    "estoque_raw": 87,
-    "estoque_formatado": "87 bdj",
+    "estoque": 0,
+    "estoque_raw": 0,
+    "estoque_formatado": "0 bdj",
     "preco_venda": 7.98,
     "custo_liquido": 5.06,
     "margem_pdv": "34.5%",
@@ -2770,9 +2770,9 @@
     "ult_compra_str": "23/10/2026 (1d)",
     "dias_sem_venda": 0,
     "dias_sem_venda_str": "Hoje (0 dias)",
-    "idade_estoque": "1 Dias",
-    "dias_estoque": 9.2,
-    "data_coleta": "2026-12-02"
+    "idade_estoque": "0 Dias",
+    "dias_estoque": 0.0,
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -2784,9 +2784,9 @@
     "unidade_rotulo": "Quilo",
     "curva": "A",
     "giro": "ALTO",
-    "estoque": 64.065,
-    "estoque_raw": 64.065,
-    "estoque_formatado": "64,065 kg",
+    "estoque": 0.0,
+    "estoque_raw": 0.0,
+    "estoque_formatado": "0,000 kg",
     "preco_venda": 10.71,
     "custo_liquido": 5.96,
     "margem_pdv": "43.6%",
@@ -2795,9 +2795,9 @@
     "ult_compra_str": "20/10/2026 (4d)",
     "dias_sem_venda": 0,
     "dias_sem_venda_str": "Hoje (0 dias)",
-    "idade_estoque": "4 Dias",
-    "dias_estoque": 4.3,
-    "data_coleta": "2026-12-02"
+    "idade_estoque": "0 Dias",
+    "dias_estoque": 0.0,
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -2822,7 +2822,7 @@
     "dias_sem_venda_str": "Hoje (0 dias)",
     "idade_estoque": "0 Dias",
     "dias_estoque": 0.0,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -2834,9 +2834,9 @@
     "unidade_rotulo": "Quilo",
     "curva": "A",
     "giro": "ALTO",
-    "estoque": 568.23,
-    "estoque_raw": 568.23,
-    "estoque_formatado": "568,230 kg",
+    "estoque": 362.515,
+    "estoque_raw": 362.515,
+    "estoque_formatado": "362,515 kg",
     "preco_venda": 11.98,
     "custo_liquido": 4.88,
     "margem_pdv": "41.6%",
@@ -2847,7 +2847,7 @@
     "dias_sem_venda_str": "Hoje (0 dias)",
     "idade_estoque": "2 Dias",
     "dias_estoque": 4.5,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -2859,9 +2859,9 @@
     "unidade_rotulo": "Bandeja",
     "curva": "B",
     "giro": "MEDIO",
-    "estoque": 13,
-    "estoque_raw": 13,
-    "estoque_formatado": "13 bdj",
+    "estoque": 0,
+    "estoque_raw": 0,
+    "estoque_formatado": "0 bdj",
     "preco_venda": 10.98,
     "custo_liquido": 4.53,
     "margem_pdv": "53.1%",
@@ -2870,9 +2870,9 @@
     "ult_compra_str": "16/10/2026 (8d)",
     "dias_sem_venda": 4,
     "dias_sem_venda_str": "4 dias",
-    "idade_estoque": "4 Dias",
-    "dias_estoque": 4.3,
-    "data_coleta": "2026-12-02"
+    "idade_estoque": "0 Dias",
+    "dias_estoque": 0.0,
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -2897,7 +2897,7 @@
     "dias_sem_venda_str": "Hoje (0 dias)",
     "idade_estoque": "0 Dias",
     "dias_estoque": 0.0,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -2909,9 +2909,9 @@
     "unidade_rotulo": "Bandeja",
     "curva": "B",
     "giro": "MEDIO",
-    "estoque": 7,
-    "estoque_raw": 7,
-    "estoque_formatado": "7 bdj",
+    "estoque": 0,
+    "estoque_raw": 0,
+    "estoque_formatado": "0 bdj",
     "preco_venda": 7.98,
     "custo_liquido": 4.14,
     "margem_pdv": "61.4%",
@@ -2920,9 +2920,9 @@
     "ult_compra_str": "23/10/2026 (1d)",
     "dias_sem_venda": 0,
     "dias_sem_venda_str": "Hoje (0 dias)",
-    "idade_estoque": "5 Dias",
-    "dias_estoque": 9.2,
-    "data_coleta": "2026-12-02"
+    "idade_estoque": "0 Dias",
+    "dias_estoque": 0.0,
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -2934,9 +2934,9 @@
     "unidade_rotulo": "Bandeja",
     "curva": "B",
     "giro": "MEDIO",
-    "estoque": 4,
-    "estoque_raw": 4,
-    "estoque_formatado": "4 bdj",
+    "estoque": 2,
+    "estoque_raw": 2,
+    "estoque_formatado": "2 bdj",
     "preco_venda": 9.98,
     "custo_liquido": 4.73,
     "margem_pdv": "48.6%",
@@ -2947,7 +2947,7 @@
     "dias_sem_venda_str": "Hoje (0 dias)",
     "idade_estoque": "2 Dias",
     "dias_estoque": 25.8,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -2959,9 +2959,9 @@
     "unidade_rotulo": "Quilo",
     "curva": "B",
     "giro": "MEDIO",
-    "estoque": 6.007,
-    "estoque_raw": 6.007,
-    "estoque_formatado": "6,007 kg",
+    "estoque": 0.0,
+    "estoque_raw": 0.0,
+    "estoque_formatado": "0,000 kg",
     "preco_venda": 7.98,
     "custo_liquido": 10.89,
     "margem_pdv": "49.9%",
@@ -2970,9 +2970,9 @@
     "ult_compra_str": "19/10/2026 (5d)",
     "dias_sem_venda": 0,
     "dias_sem_venda_str": "Hoje (0 dias)",
-    "idade_estoque": "13 Dias",
-    "dias_estoque": 15.9,
-    "data_coleta": "2026-12-02"
+    "idade_estoque": "0 Dias",
+    "dias_estoque": 0.0,
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -2984,9 +2984,9 @@
     "unidade_rotulo": "Quilo",
     "curva": "A",
     "giro": "ALTO",
-    "estoque": 45.377,
-    "estoque_raw": 45.377,
-    "estoque_formatado": "45,377 kg",
+    "estoque": 20.537,
+    "estoque_raw": 20.537,
+    "estoque_formatado": "20,537 kg",
     "preco_venda": 16.9,
     "custo_liquido": 8.15,
     "margem_pdv": "44.0%",
@@ -2997,7 +2997,7 @@
     "dias_sem_venda_str": "Hoje (0 dias)",
     "idade_estoque": "4 Dias",
     "dias_estoque": 11.8,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -3022,7 +3022,7 @@
     "dias_sem_venda_str": "Hoje (0 dias)",
     "idade_estoque": "0 Dias",
     "dias_estoque": 0.0,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -3047,7 +3047,7 @@
     "dias_sem_venda_str": "73 dias",
     "idade_estoque": "0 Dias",
     "dias_estoque": 0.0,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -3072,7 +3072,7 @@
     "dias_sem_venda_str": "118 dias",
     "idade_estoque": "0 Dias",
     "dias_estoque": 0.0,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -3084,9 +3084,9 @@
     "unidade_rotulo": "Quilo",
     "curva": "B",
     "giro": "MEDIO",
-    "estoque": 7.43,
-    "estoque_raw": 7.43,
-    "estoque_formatado": "7,430 kg",
+    "estoque": 0.0,
+    "estoque_raw": 0.0,
+    "estoque_formatado": "0,000 kg",
     "preco_venda": 12.98,
     "custo_liquido": 10.12,
     "margem_pdv": "42.2%",
@@ -3097,7 +3097,7 @@
     "dias_sem_venda_str": "Hoje (0 dias)",
     "idade_estoque": "0 Dias",
     "dias_estoque": 0.0,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -3122,7 +3122,7 @@
     "dias_sem_venda_str": "22 dias",
     "idade_estoque": "4 Dias",
     "dias_estoque": 4.0,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -3147,7 +3147,7 @@
     "dias_sem_venda_str": "225 dias",
     "idade_estoque": "0 Dias",
     "dias_estoque": 0.0,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -3159,9 +3159,9 @@
     "unidade_rotulo": "Bandeja",
     "curva": "C",
     "giro": "BAIXO",
-    "estoque": 19,
-    "estoque_raw": 19,
-    "estoque_formatado": "19 bdj",
+    "estoque": 0,
+    "estoque_raw": 0,
+    "estoque_formatado": "0 bdj",
     "preco_venda": 14.98,
     "custo_liquido": 6.95,
     "margem_pdv": "53.5%",
@@ -3170,9 +3170,9 @@
     "ult_compra_str": "21/10/2026 (3d)",
     "dias_sem_venda": 0,
     "dias_sem_venda_str": "Hoje (0 dias)",
-    "idade_estoque": "8 Dias",
-    "dias_estoque": 18.8,
-    "data_coleta": "2026-12-02"
+    "idade_estoque": "0 Dias",
+    "dias_estoque": 0.0,
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -3184,9 +3184,9 @@
     "unidade_rotulo": "Unidade",
     "curva": "C",
     "giro": "BAIXO",
-    "estoque": 6,
-    "estoque_raw": 6,
-    "estoque_formatado": "6 un",
+    "estoque": 0,
+    "estoque_raw": 0,
+    "estoque_formatado": "0 un",
     "preco_venda": 49.45,
     "custo_liquido": 17.33,
     "margem_pdv": "47.8%",
@@ -3195,9 +3195,9 @@
     "ult_compra_str": "19/10/2026 (5d)",
     "dias_sem_venda": 2,
     "dias_sem_venda_str": "2 dias",
-    "idade_estoque": "166 Dias",
-    "dias_estoque": 200.0,
-    "data_coleta": "2026-12-02"
+    "idade_estoque": "0 Dias",
+    "dias_estoque": 0.0,
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -3222,7 +3222,7 @@
     "dias_sem_venda_str": "Hoje (0 dias)",
     "idade_estoque": "0 Dias",
     "dias_estoque": 0.0,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -3234,9 +3234,9 @@
     "unidade_rotulo": "Quilo",
     "curva": "A",
     "giro": "ALTO",
-    "estoque": -1.02,
-    "estoque_raw": -1.02,
-    "estoque_formatado": "-1,020 kg",
+    "estoque": 0.0,
+    "estoque_raw": 0.0,
+    "estoque_formatado": "0,000 kg",
     "preco_venda": 5.98,
     "custo_liquido": 10.34,
     "margem_pdv": "49.8%",
@@ -3247,7 +3247,7 @@
     "dias_sem_venda_str": "Hoje (0 dias)",
     "idade_estoque": "0 Dias",
     "dias_estoque": 0.0,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -3272,7 +3272,7 @@
     "dias_sem_venda_str": "1 dia",
     "idade_estoque": "0 Dias",
     "dias_estoque": 0.0,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -3284,9 +3284,9 @@
     "unidade_rotulo": "Quilo",
     "curva": "B",
     "giro": "MEDIO",
-    "estoque": 108.28,
-    "estoque_raw": 108.28,
-    "estoque_formatado": "108,280 kg",
+    "estoque": 60.26,
+    "estoque_raw": 60.26,
+    "estoque_formatado": "60,260 kg",
     "preco_venda": 22.96,
     "custo_liquido": 13.37,
     "margem_pdv": "44.9%",
@@ -3297,7 +3297,7 @@
     "dias_sem_venda_str": "Hoje (0 dias)",
     "idade_estoque": "29 Dias",
     "dias_estoque": 35.3,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -3309,9 +3309,9 @@
     "unidade_rotulo": "Unidade",
     "curva": "B",
     "giro": "MEDIO",
-    "estoque": 15,
-    "estoque_raw": 15,
-    "estoque_formatado": "15 un",
+    "estoque": 11,
+    "estoque_raw": 11,
+    "estoque_formatado": "11 un",
     "preco_venda": 7.28,
     "custo_liquido": 3.87,
     "margem_pdv": "52.0%",
@@ -3322,7 +3322,7 @@
     "dias_sem_venda_str": "Hoje (0 dias)",
     "idade_estoque": "4 Dias",
     "dias_estoque": 2.8,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -3334,9 +3334,9 @@
     "unidade_rotulo": "Bandeja",
     "curva": "B",
     "giro": "MEDIO",
-    "estoque": 20,
-    "estoque_raw": 20,
-    "estoque_formatado": "20 bdj",
+    "estoque": 9,
+    "estoque_raw": 9,
+    "estoque_formatado": "9 bdj",
     "preco_venda": 10.9,
     "custo_liquido": 2.7,
     "margem_pdv": "60.7%",
@@ -3347,7 +3347,7 @@
     "dias_sem_venda_str": "Hoje (0 dias)",
     "idade_estoque": "0 Dias",
     "dias_estoque": 0.0,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -3372,7 +3372,7 @@
     "dias_sem_venda_str": "16 dias",
     "idade_estoque": "9 Dias",
     "dias_estoque": 5.3,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -3384,9 +3384,9 @@
     "unidade_rotulo": "Bandeja",
     "curva": "C",
     "giro": "BAIXO",
-    "estoque": 2,
-    "estoque_raw": 2,
-    "estoque_formatado": "2 bdj",
+    "estoque": 0,
+    "estoque_raw": 0,
+    "estoque_formatado": "0 bdj",
     "preco_venda": 26.98,
     "custo_liquido": 5.31,
     "margem_pdv": "42.9%",
@@ -3395,9 +3395,9 @@
     "ult_compra_str": "23/10/2026 (1d)",
     "dias_sem_venda": 1,
     "dias_sem_venda_str": "1 dia",
-    "idade_estoque": "36 Dias",
-    "dias_estoque": 15.9,
-    "data_coleta": "2026-12-02"
+    "idade_estoque": "0 Dias",
+    "dias_estoque": 0.0,
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -3409,9 +3409,9 @@
     "unidade_rotulo": "Bandeja",
     "curva": "C",
     "giro": "BAIXO",
-    "estoque": 18,
-    "estoque_raw": 18,
-    "estoque_formatado": "18 bdj",
+    "estoque": 0,
+    "estoque_raw": 0,
+    "estoque_formatado": "0 bdj",
     "preco_venda": 15.9,
     "custo_liquido": 8.4,
     "margem_pdv": "45.5%",
@@ -3420,9 +3420,9 @@
     "ult_compra_str": "23/10/2026 (1d)",
     "dias_sem_venda": 0,
     "dias_sem_venda_str": "Hoje (0 dias)",
-    "idade_estoque": "36 Dias",
+    "idade_estoque": "0 Dias",
     "dias_estoque": 0.0,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -3434,9 +3434,9 @@
     "unidade_rotulo": "Bandeja",
     "curva": "C",
     "giro": "BAIXO",
-    "estoque": 86,
-    "estoque_raw": 86,
-    "estoque_formatado": "86 bdj",
+    "estoque": 0,
+    "estoque_raw": 0,
+    "estoque_formatado": "0 bdj",
     "preco_venda": 8.98,
     "custo_liquido": 7.69,
     "margem_pdv": "43.1%",
@@ -3447,7 +3447,7 @@
     "dias_sem_venda_str": "3 dias",
     "idade_estoque": "0 Dias",
     "dias_estoque": 0.0,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -3472,7 +3472,7 @@
     "dias_sem_venda_str": "118 dias",
     "idade_estoque": "0 Dias",
     "dias_estoque": 0.0,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -3484,9 +3484,9 @@
     "unidade_rotulo": "Unidade",
     "curva": "B",
     "giro": "MEDIO",
-    "estoque": 16,
-    "estoque_raw": 16,
-    "estoque_formatado": "16 un",
+    "estoque": 9,
+    "estoque_raw": 9,
+    "estoque_formatado": "9 un",
     "preco_venda": 25.9,
     "custo_liquido": 9.35,
     "margem_pdv": "61.1%",
@@ -3497,7 +3497,7 @@
     "dias_sem_venda_str": "Hoje (0 dias)",
     "idade_estoque": "0 Dias",
     "dias_estoque": 0.0,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -3522,7 +3522,7 @@
     "dias_sem_venda_str": "Hoje (0 dias)",
     "idade_estoque": "0 Dias",
     "dias_estoque": 0.0,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -3534,9 +3534,9 @@
     "unidade_rotulo": "Bandeja",
     "curva": "A",
     "giro": "ALTO",
-    "estoque": 97,
-    "estoque_raw": 97,
-    "estoque_formatado": "97 bdj",
+    "estoque": 93,
+    "estoque_raw": 93,
+    "estoque_formatado": "93 bdj",
     "preco_venda": 15.9,
     "custo_liquido": 5.87,
     "margem_pdv": "46.5%",
@@ -3547,7 +3547,7 @@
     "dias_sem_venda_str": "Hoje (0 dias)",
     "idade_estoque": "4 Dias",
     "dias_estoque": 7.4,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -3572,7 +3572,7 @@
     "dias_sem_venda_str": "84 dias",
     "idade_estoque": "4 Dias",
     "dias_estoque": 7.4,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -3584,9 +3584,9 @@
     "unidade_rotulo": "Bandeja",
     "curva": "C",
     "giro": "BAIXO",
-    "estoque": 296,
-    "estoque_raw": 296,
-    "estoque_formatado": "296 bdj",
+    "estoque": 293,
+    "estoque_raw": 293,
+    "estoque_formatado": "293 bdj",
     "preco_venda": 15.9,
     "custo_liquido": 6.32,
     "margem_pdv": "53.9%",
@@ -3597,7 +3597,7 @@
     "dias_sem_venda_str": "167 dias",
     "idade_estoque": "6 Dias",
     "dias_estoque": 17.2,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -3609,9 +3609,9 @@
     "unidade_rotulo": "Quilo",
     "curva": "A",
     "giro": "ALTO",
-    "estoque": 502.385,
-    "estoque_raw": 502.385,
-    "estoque_formatado": "502,385 kg",
+    "estoque": 247.39,
+    "estoque_raw": 247.39,
+    "estoque_formatado": "247,390 kg",
     "preco_venda": 29.9,
     "custo_liquido": 2.02,
     "margem_pdv": "57.8%",
@@ -3622,7 +3622,7 @@
     "dias_sem_venda_str": "63 dias",
     "idade_estoque": "90 Dias",
     "dias_estoque": 2.6,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -3647,7 +3647,7 @@
     "dias_sem_venda_str": "66 dias",
     "idade_estoque": "0 Dias",
     "dias_estoque": 0.0,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -3672,7 +3672,7 @@
     "dias_sem_venda_str": "Hoje (0 dias)",
     "idade_estoque": "0 Dias",
     "dias_estoque": 0.0,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -3697,7 +3697,7 @@
     "dias_sem_venda_str": "Hoje (0 dias)",
     "idade_estoque": "0 Dias",
     "dias_estoque": 0.0,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -3722,7 +3722,7 @@
     "dias_sem_venda_str": "Hoje (0 dias)",
     "idade_estoque": "0 Dias",
     "dias_estoque": 0.0,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -3747,7 +3747,7 @@
     "dias_sem_venda_str": "Hoje (0 dias)",
     "idade_estoque": "0 Dias",
     "dias_estoque": 0.0,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -3772,7 +3772,7 @@
     "dias_sem_venda_str": "226 dias",
     "idade_estoque": "0 Dias",
     "dias_estoque": 0.0,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -3797,7 +3797,7 @@
     "dias_sem_venda_str": "754 dias",
     "idade_estoque": "0 Dias",
     "dias_estoque": 0.0,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -3809,9 +3809,9 @@
     "unidade_rotulo": "Pacote",
     "curva": "A",
     "giro": "ALTO",
-    "estoque": 184,
-    "estoque_raw": 184,
-    "estoque_formatado": "184 pct",
+    "estoque": 175,
+    "estoque_raw": 175,
+    "estoque_formatado": "175 pct",
     "preco_venda": 12.48,
     "custo_liquido": 7.91,
     "margem_pdv": "35.1%",
@@ -3822,7 +3822,7 @@
     "dias_sem_venda_str": "Hoje (0 dias)",
     "idade_estoque": "0 Dias",
     "dias_estoque": 0.0,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -3847,7 +3847,7 @@
     "dias_sem_venda_str": "16 dias",
     "idade_estoque": "0 Dias",
     "dias_estoque": 0.0,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -3872,7 +3872,7 @@
     "dias_sem_venda_str": "5 dias",
     "idade_estoque": "0 Dias",
     "dias_estoque": 0.0,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -3897,7 +3897,7 @@
     "dias_sem_venda_str": "7 dias",
     "idade_estoque": "0 Dias",
     "dias_estoque": 0.0,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -3909,9 +3909,9 @@
     "unidade_rotulo": "Bandeja",
     "curva": "B",
     "giro": "MEDIO",
-    "estoque": 5,
-    "estoque_raw": 5,
-    "estoque_formatado": "5 bdj",
+    "estoque": 3,
+    "estoque_raw": 3,
+    "estoque_formatado": "3 bdj",
     "preco_venda": 8.98,
     "custo_liquido": 4.84,
     "margem_pdv": "43.4%",
@@ -3922,7 +3922,7 @@
     "dias_sem_venda_str": "54 dias",
     "idade_estoque": "29 Dias",
     "dias_estoque": 11.1,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -3934,9 +3934,9 @@
     "unidade_rotulo": "Unidade",
     "curva": "C",
     "giro": "BAIXO",
-    "estoque": 36,
-    "estoque_raw": 36,
-    "estoque_formatado": "36 un",
+    "estoque": 0,
+    "estoque_raw": 0,
+    "estoque_formatado": "0 un",
     "preco_venda": 13.98,
     "custo_liquido": 14.84,
     "margem_pdv": "47.5%",
@@ -3945,9 +3945,9 @@
     "ult_compra_str": "19/10/2026 (5d)",
     "dias_sem_venda": 0,
     "dias_sem_venda_str": "Hoje (0 dias)",
-    "idade_estoque": "9 Dias",
-    "dias_estoque": 176.9,
-    "data_coleta": "2026-12-02"
+    "idade_estoque": "0 Dias",
+    "dias_estoque": 0.0,
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -3959,9 +3959,9 @@
     "unidade_rotulo": "Bandeja",
     "curva": "C",
     "giro": "BAIXO",
-    "estoque": 10,
-    "estoque_raw": 10,
-    "estoque_formatado": "10 bdj",
+    "estoque": 0,
+    "estoque_raw": 0,
+    "estoque_formatado": "0 bdj",
     "preco_venda": 36.9,
     "custo_liquido": 4.18,
     "margem_pdv": "54.7%",
@@ -3970,9 +3970,9 @@
     "ult_compra_str": "19/10/2026 (5d)",
     "dias_sem_venda": 1,
     "dias_sem_venda_str": "1 dia",
-    "idade_estoque": "11 Dias",
-    "dias_estoque": 40.3,
-    "data_coleta": "2026-12-02"
+    "idade_estoque": "0 Dias",
+    "dias_estoque": 0.0,
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -3997,7 +3997,7 @@
     "dias_sem_venda_str": "13 dias",
     "idade_estoque": "11 Dias",
     "dias_estoque": 40.3,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -4009,9 +4009,9 @@
     "unidade_rotulo": "Bandeja",
     "curva": "B",
     "giro": "MEDIO",
-    "estoque": 12,
-    "estoque_raw": 12,
-    "estoque_formatado": "12 bdj",
+    "estoque": 0,
+    "estoque_raw": 0,
+    "estoque_formatado": "0 bdj",
     "preco_venda": 13.98,
     "custo_liquido": 4.11,
     "margem_pdv": "55.2%",
@@ -4020,9 +4020,9 @@
     "ult_compra_str": "20/10/2026 (4d)",
     "dias_sem_venda": 3,
     "dias_sem_venda_str": "3 dias",
-    "idade_estoque": "1 Dias",
-    "dias_estoque": 3.0,
-    "data_coleta": "2026-12-02"
+    "idade_estoque": "0 Dias",
+    "dias_estoque": 0.0,
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -4047,7 +4047,7 @@
     "dias_sem_venda_str": "Hoje (0 dias)",
     "idade_estoque": "0 Dias",
     "dias_estoque": 0.0,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -4059,9 +4059,9 @@
     "unidade_rotulo": "Bandeja",
     "curva": "C",
     "giro": "BAIXO",
-    "estoque": 2,
-    "estoque_raw": 2,
-    "estoque_formatado": "2 bdj",
+    "estoque": 0,
+    "estoque_raw": 0,
+    "estoque_formatado": "0 bdj",
     "preco_venda": 5.48,
     "custo_liquido": 4.67,
     "margem_pdv": "49.8%",
@@ -4070,9 +4070,9 @@
     "ult_compra_str": "16/10/2026 (8d)",
     "dias_sem_venda": 3,
     "dias_sem_venda_str": "3 dias",
-    "idade_estoque": "35 Dias",
-    "dias_estoque": 28.6,
-    "data_coleta": "2026-12-02"
+    "idade_estoque": "0 Dias",
+    "dias_estoque": 0.0,
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -4097,7 +4097,7 @@
     "dias_sem_venda_str": "9 dias",
     "idade_estoque": "0 Dias",
     "dias_estoque": 0.0,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -4122,7 +4122,7 @@
     "dias_sem_venda_str": "Hoje (0 dias)",
     "idade_estoque": "0 Dias",
     "dias_estoque": 0.0,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -4134,9 +4134,9 @@
     "unidade_rotulo": "Bandeja",
     "curva": "B",
     "giro": "MEDIO",
-    "estoque": 11,
-    "estoque_raw": 11,
-    "estoque_formatado": "11 bdj",
+    "estoque": 0,
+    "estoque_raw": 0,
+    "estoque_formatado": "0 bdj",
     "preco_venda": 19.9,
     "custo_liquido": 4.85,
     "margem_pdv": "39.6%",
@@ -4147,7 +4147,7 @@
     "dias_sem_venda_str": "4 dias",
     "idade_estoque": "0 Dias",
     "dias_estoque": 0.0,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -4159,9 +4159,9 @@
     "unidade_rotulo": "Bandeja",
     "curva": "B",
     "giro": "MEDIO",
-    "estoque": 11,
-    "estoque_raw": 11,
-    "estoque_formatado": "11 bdj",
+    "estoque": 0,
+    "estoque_raw": 0,
+    "estoque_formatado": "0 bdj",
     "preco_venda": 11.18,
     "custo_liquido": 5.87,
     "margem_pdv": "44.6%",
@@ -4172,7 +4172,7 @@
     "dias_sem_venda_str": "Hoje (0 dias)",
     "idade_estoque": "0 Dias",
     "dias_estoque": 0.0,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -4197,7 +4197,7 @@
     "dias_sem_venda_str": "21 dias",
     "idade_estoque": "0 Dias",
     "dias_estoque": 0.0,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -4209,9 +4209,9 @@
     "unidade_rotulo": "Unidade",
     "curva": "A",
     "giro": "ALTO",
-    "estoque": 254,
-    "estoque_raw": 254,
-    "estoque_formatado": "254 un",
+    "estoque": 336,
+    "estoque_raw": 336,
+    "estoque_formatado": "336 un",
     "preco_venda": 11.58,
     "custo_liquido": 8.26,
     "margem_pdv": "30.7%",
@@ -4222,7 +4222,7 @@
     "dias_sem_venda_str": "566 dias",
     "idade_estoque": "0 Dias",
     "dias_estoque": 0.0,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -4234,9 +4234,9 @@
     "unidade_rotulo": "Bandeja",
     "curva": "A",
     "giro": "ALTO",
-    "estoque": 2,
-    "estoque_raw": 2,
-    "estoque_formatado": "2 bdj",
+    "estoque": 4,
+    "estoque_raw": 4,
+    "estoque_formatado": "4 bdj",
     "preco_venda": 2.9,
     "custo_liquido": 2.27,
     "margem_pdv": "51.9%",
@@ -4247,7 +4247,7 @@
     "dias_sem_venda_str": "Hoje (0 dias)",
     "idade_estoque": "0 Dias",
     "dias_estoque": 0.0,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -4272,7 +4272,7 @@
     "dias_sem_venda_str": "Hoje (0 dias)",
     "idade_estoque": "0 Dias",
     "dias_estoque": 0.0,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -4297,7 +4297,7 @@
     "dias_sem_venda_str": "Hoje (0 dias)",
     "idade_estoque": "0 Dias",
     "dias_estoque": 0.0,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -4309,9 +4309,9 @@
     "unidade_rotulo": "Bandeja",
     "curva": "B",
     "giro": "MEDIO",
-    "estoque": 37,
-    "estoque_raw": 37,
-    "estoque_formatado": "37 bdj",
+    "estoque": 0,
+    "estoque_raw": 0,
+    "estoque_formatado": "0 bdj",
     "preco_venda": 12.98,
     "custo_liquido": 5.91,
     "margem_pdv": "52.5%",
@@ -4320,9 +4320,9 @@
     "ult_compra_str": "23/10/2026 (1d)",
     "dias_sem_venda": 0,
     "dias_sem_venda_str": "Hoje (0 dias)",
-    "idade_estoque": "3 Dias",
-    "dias_estoque": 0.4,
-    "data_coleta": "2026-12-02"
+    "idade_estoque": "0 Dias",
+    "dias_estoque": 0.0,
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -4347,7 +4347,7 @@
     "dias_sem_venda_str": "7 dias",
     "idade_estoque": "0 Dias",
     "dias_estoque": 0.0,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -4372,7 +4372,7 @@
     "dias_sem_venda_str": "Hoje (0 dias)",
     "idade_estoque": "0 Dias",
     "dias_estoque": 0.0,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -4384,9 +4384,9 @@
     "unidade_rotulo": "Bandeja",
     "curva": "A",
     "giro": "ALTO",
-    "estoque": 2,
-    "estoque_raw": 2,
-    "estoque_formatado": "2 bdj",
+    "estoque": 0,
+    "estoque_raw": 0,
+    "estoque_formatado": "0 bdj",
     "preco_venda": 4.88,
     "custo_liquido": 3.08,
     "margem_pdv": "43.8%",
@@ -4395,9 +4395,9 @@
     "ult_compra_str": "23/10/2026 (1d)",
     "dias_sem_venda": 0,
     "dias_sem_venda_str": "Hoje (0 dias)",
-    "idade_estoque": "1 Dias",
+    "idade_estoque": "0 Dias",
     "dias_estoque": 0.0,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -4422,7 +4422,7 @@
     "dias_sem_venda_str": "123 dias",
     "idade_estoque": "0 Dias",
     "dias_estoque": 0.0,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -4434,9 +4434,9 @@
     "unidade_rotulo": "Bandeja",
     "curva": "A",
     "giro": "ALTO",
-    "estoque": 11,
-    "estoque_raw": 11,
-    "estoque_formatado": "11 bdj",
+    "estoque": 0,
+    "estoque_raw": 0,
+    "estoque_formatado": "0 bdj",
     "preco_venda": 1.99,
     "custo_liquido": 3.86,
     "margem_pdv": "49.8%",
@@ -4445,9 +4445,9 @@
     "ult_compra_str": "19/10/2026 (5d)",
     "dias_sem_venda": 22,
     "dias_sem_venda_str": "22 dias",
-    "idade_estoque": "31 Dias",
-    "dias_estoque": 166.7,
-    "data_coleta": "2026-12-02"
+    "idade_estoque": "0 Dias",
+    "dias_estoque": 0.0,
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -4459,9 +4459,9 @@
     "unidade_rotulo": "Unidade",
     "curva": "C",
     "giro": "BAIXO",
-    "estoque": 5,
-    "estoque_raw": 5,
-    "estoque_formatado": "5 un",
+    "estoque": 0,
+    "estoque_raw": 0,
+    "estoque_formatado": "0 un",
     "preco_venda": 11.9,
     "custo_liquido": 4.93,
     "margem_pdv": "61.9%",
@@ -4470,9 +4470,9 @@
     "ult_compra_str": "16/10/2026 (8d)",
     "dias_sem_venda": 3,
     "dias_sem_venda_str": "3 dias",
-    "idade_estoque": "31 Dias",
-    "dias_estoque": 166.7,
-    "data_coleta": "2026-12-02"
+    "idade_estoque": "0 Dias",
+    "dias_estoque": 0.0,
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -4484,9 +4484,9 @@
     "unidade_rotulo": "Unidade",
     "curva": "A",
     "giro": "ALTO",
-    "estoque": 93,
-    "estoque_raw": 93,
-    "estoque_formatado": "93 un",
+    "estoque": 81,
+    "estoque_raw": 81,
+    "estoque_formatado": "81 un",
     "preco_venda": 12.98,
     "custo_liquido": 7.04,
     "margem_pdv": "42.2%",
@@ -4497,7 +4497,7 @@
     "dias_sem_venda_str": "Hoje (0 dias)",
     "idade_estoque": "136 Dias",
     "dias_estoque": 500.0,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -4522,7 +4522,7 @@
     "dias_sem_venda_str": "Hoje (0 dias)",
     "idade_estoque": "0 Dias",
     "dias_estoque": 0.0,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -4547,7 +4547,7 @@
     "dias_sem_venda_str": "23 dias",
     "idade_estoque": "8 Dias",
     "dias_estoque": 37.8,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -4559,9 +4559,9 @@
     "unidade_rotulo": "Unidade",
     "curva": "C",
     "giro": "BAIXO",
-    "estoque": 9,
-    "estoque_raw": 9,
-    "estoque_formatado": "9 un",
+    "estoque": 1,
+    "estoque_raw": 1,
+    "estoque_formatado": "1 un",
     "preco_venda": 14.98,
     "custo_liquido": 5.42,
     "margem_pdv": "51.2%",
@@ -4572,7 +4572,7 @@
     "dias_sem_venda_str": "18 dias",
     "idade_estoque": "8 Dias",
     "dias_estoque": 37.8,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -4584,9 +4584,9 @@
     "unidade_rotulo": "Unidade",
     "curva": "B",
     "giro": "MEDIO",
-    "estoque": 2,
-    "estoque_raw": 2,
-    "estoque_formatado": "2 un",
+    "estoque": 0,
+    "estoque_raw": 0,
+    "estoque_formatado": "0 un",
     "preco_venda": 14.98,
     "custo_liquido": 7.08,
     "margem_pdv": "66.0%",
@@ -4595,9 +4595,9 @@
     "ult_compra_str": "21/10/2026 (3d)",
     "dias_sem_venda": 4,
     "dias_sem_venda_str": "4 dias",
-    "idade_estoque": "134 Dias",
+    "idade_estoque": "0 Dias",
     "dias_estoque": 0.0,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -4622,7 +4622,7 @@
     "dias_sem_venda_str": "7 dias",
     "idade_estoque": "0 Dias",
     "dias_estoque": 0.0,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -4647,7 +4647,7 @@
     "dias_sem_venda_str": "Hoje (0 dias)",
     "idade_estoque": "0 Dias",
     "dias_estoque": 0.0,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -4659,9 +4659,9 @@
     "unidade_rotulo": "Unidade",
     "curva": "A",
     "giro": "ALTO",
-    "estoque": 2,
-    "estoque_raw": 2,
-    "estoque_formatado": "2 un",
+    "estoque": 0,
+    "estoque_raw": 0,
+    "estoque_formatado": "0 un",
     "preco_venda": 9.98,
     "custo_liquido": 10.4,
     "margem_pdv": "19.8%",
@@ -4670,9 +4670,9 @@
     "ult_compra_str": "21/10/2026 (3d)",
     "dias_sem_venda": 0,
     "dias_sem_venda_str": "Hoje (0 dias)",
-    "idade_estoque": "7 Dias",
-    "dias_estoque": 3.4,
-    "data_coleta": "2026-12-02"
+    "idade_estoque": "0 Dias",
+    "dias_estoque": 0.0,
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -4697,7 +4697,7 @@
     "dias_sem_venda_str": "Hoje (0 dias)",
     "idade_estoque": "3 Dias",
     "dias_estoque": 17.4,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -4722,7 +4722,7 @@
     "dias_sem_venda_str": "2 dias",
     "idade_estoque": "0 Dias",
     "dias_estoque": 0.0,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -4734,9 +4734,9 @@
     "unidade_rotulo": "Bandeja",
     "curva": "C",
     "giro": "BAIXO",
-    "estoque": 57,
-    "estoque_raw": 57,
-    "estoque_formatado": "57 bdj",
+    "estoque": 55,
+    "estoque_raw": 55,
+    "estoque_formatado": "55 bdj",
     "preco_venda": 10.98,
     "custo_liquido": 4.7,
     "margem_pdv": "63.1%",
@@ -4747,7 +4747,7 @@
     "dias_sem_venda_str": "33 dias",
     "idade_estoque": "7 Dias",
     "dias_estoque": 75.8,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -4759,9 +4759,9 @@
     "unidade_rotulo": "Bandeja",
     "curva": "B",
     "giro": "MEDIO",
-    "estoque": 12,
-    "estoque_raw": 12,
-    "estoque_formatado": "12 bdj",
+    "estoque": 9,
+    "estoque_raw": 9,
+    "estoque_formatado": "9 bdj",
     "preco_venda": 29.0,
     "custo_liquido": 5.5,
     "margem_pdv": "46.5%",
@@ -4772,7 +4772,7 @@
     "dias_sem_venda_str": "24 dias",
     "idade_estoque": "4 Dias",
     "dias_estoque": 3.3,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -4784,9 +4784,9 @@
     "unidade_rotulo": "Bandeja",
     "curva": "B",
     "giro": "MEDIO",
-    "estoque": 10,
-    "estoque_raw": 10,
-    "estoque_formatado": "10 bdj",
+    "estoque": 0,
+    "estoque_raw": 0,
+    "estoque_formatado": "0 bdj",
     "preco_venda": 16.36,
     "custo_liquido": 9.0,
     "margem_pdv": "50.6%",
@@ -4795,9 +4795,9 @@
     "ult_compra_str": "20/10/2026 (4d)",
     "dias_sem_venda": 0,
     "dias_sem_venda_str": "Hoje (0 dias)",
-    "idade_estoque": "122 Dias",
-    "dias_estoque": 542.9,
-    "data_coleta": "2026-12-02"
+    "idade_estoque": "0 Dias",
+    "dias_estoque": 0.0,
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -4822,7 +4822,7 @@
     "dias_sem_venda_str": "Hoje (0 dias)",
     "idade_estoque": "0 Dias",
     "dias_estoque": 0.0,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -4834,9 +4834,9 @@
     "unidade_rotulo": "Bandeja",
     "curva": "B",
     "giro": "MEDIO",
-    "estoque": 43,
-    "estoque_raw": 43,
-    "estoque_formatado": "43 bdj",
+    "estoque": 0,
+    "estoque_raw": 0,
+    "estoque_formatado": "0 bdj",
     "preco_venda": 9.98,
     "custo_liquido": 4.02,
     "margem_pdv": "48.4%",
@@ -4845,9 +4845,9 @@
     "ult_compra_str": "20/10/2026 (4d)",
     "dias_sem_venda": 0,
     "dias_sem_venda_str": "Hoje (0 dias)",
-    "idade_estoque": "4 Dias",
-    "dias_estoque": 5.6,
-    "data_coleta": "2026-12-02"
+    "idade_estoque": "0 Dias",
+    "dias_estoque": 0.0,
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -4859,9 +4859,9 @@
     "unidade_rotulo": "Unidade",
     "curva": "A",
     "giro": "ALTO",
-    "estoque": 17,
-    "estoque_raw": 17,
-    "estoque_formatado": "17 un",
+    "estoque": 13,
+    "estoque_raw": 13,
+    "estoque_formatado": "13 un",
     "preco_venda": 39.9,
     "custo_liquido": 8.5,
     "margem_pdv": "31.1%",
@@ -4872,7 +4872,7 @@
     "dias_sem_venda_str": "1 dia",
     "idade_estoque": "7 Dias",
     "dias_estoque": 5.5,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -4884,9 +4884,9 @@
     "unidade_rotulo": "Unidade",
     "curva": "C",
     "giro": "BAIXO",
-    "estoque": 8,
-    "estoque_raw": 8,
-    "estoque_formatado": "8 un",
+    "estoque": 0,
+    "estoque_raw": 0,
+    "estoque_formatado": "0 un",
     "preco_venda": 9.98,
     "custo_liquido": 6.45,
     "margem_pdv": "58.9%",
@@ -4895,9 +4895,9 @@
     "ult_compra_str": "23/10/2026 (1d)",
     "dias_sem_venda": 0,
     "dias_sem_venda_str": "Hoje (0 dias)",
-    "idade_estoque": "24 Dias",
-    "dias_estoque": 214.3,
-    "data_coleta": "2026-12-02"
+    "idade_estoque": "0 Dias",
+    "dias_estoque": 0.0,
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -4922,7 +4922,7 @@
     "dias_sem_venda_str": "Hoje (0 dias)",
     "idade_estoque": "0 Dias",
     "dias_estoque": 0.0,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -4947,7 +4947,7 @@
     "dias_sem_venda_str": "131 dias",
     "idade_estoque": "24 Dias",
     "dias_estoque": 214.3,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -4959,9 +4959,9 @@
     "unidade_rotulo": "Unidade",
     "curva": "A",
     "giro": "ALTO",
-    "estoque": -2,
-    "estoque_raw": -2,
-    "estoque_formatado": "-2 un",
+    "estoque": 0,
+    "estoque_raw": 0,
+    "estoque_formatado": "0 un",
     "preco_venda": 4.98,
     "custo_liquido": 6.38,
     "margem_pdv": "57.0%",
@@ -4972,7 +4972,7 @@
     "dias_sem_venda_str": "4 dias",
     "idade_estoque": "0 Dias",
     "dias_estoque": 0.0,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -4984,9 +4984,9 @@
     "unidade_rotulo": "Bandeja",
     "curva": "B",
     "giro": "MEDIO",
-    "estoque": -297,
-    "estoque_raw": -297,
-    "estoque_formatado": "-297 bdj",
+    "estoque": -360,
+    "estoque_raw": -360,
+    "estoque_formatado": "-360 bdj",
     "preco_venda": 11.98,
     "custo_liquido": 6.71,
     "margem_pdv": "42.5%",
@@ -4997,7 +4997,7 @@
     "dias_sem_venda_str": "Hoje (0 dias)",
     "idade_estoque": "0 Dias",
     "dias_estoque": 0.0,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -5022,7 +5022,7 @@
     "dias_sem_venda_str": "Hoje (0 dias)",
     "idade_estoque": "0 Dias",
     "dias_estoque": 0.0,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -5034,9 +5034,9 @@
     "unidade_rotulo": "Bandeja",
     "curva": "C",
     "giro": "BAIXO",
-    "estoque": 96,
-    "estoque_raw": 96,
-    "estoque_formatado": "96 bdj",
+    "estoque": 92,
+    "estoque_raw": 92,
+    "estoque_formatado": "92 bdj",
     "preco_venda": 10.98,
     "custo_liquido": 6.74,
     "margem_pdv": "63.1%",
@@ -5047,7 +5047,7 @@
     "dias_sem_venda_str": "33 dias",
     "idade_estoque": "0 Dias",
     "dias_estoque": 0.0,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -5072,7 +5072,7 @@
     "dias_sem_venda_str": "Hoje (0 dias)",
     "idade_estoque": "18 Dias",
     "dias_estoque": 0.0,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -5084,9 +5084,9 @@
     "unidade_rotulo": "Bandeja",
     "curva": "A",
     "giro": "ALTO",
-    "estoque": 1,
-    "estoque_raw": 1,
-    "estoque_formatado": "1 bdj",
+    "estoque": 101,
+    "estoque_raw": 101,
+    "estoque_formatado": "101 bdj",
     "preco_venda": 5.48,
     "custo_liquido": 3.6,
     "margem_pdv": "49.8%",
@@ -5097,7 +5097,7 @@
     "dias_sem_venda_str": "Hoje (0 dias)",
     "idade_estoque": "13 Dias",
     "dias_estoque": 66.7,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -5109,9 +5109,9 @@
     "unidade_rotulo": "Unidade",
     "curva": "B",
     "giro": "MEDIO",
-    "estoque": 9,
-    "estoque_raw": 9,
-    "estoque_formatado": "9 un",
+    "estoque": 0,
+    "estoque_raw": 0,
+    "estoque_formatado": "0 un",
     "preco_venda": 39.9,
     "custo_liquido": 2.79,
     "margem_pdv": "40.5%",
@@ -5120,9 +5120,9 @@
     "ult_compra_str": "16/09/2026 (38d)",
     "dias_sem_venda": 6,
     "dias_sem_venda_str": "6 dias",
-    "idade_estoque": "2 Dias",
-    "dias_estoque": 6.2,
-    "data_coleta": "2026-12-02"
+    "idade_estoque": "0 Dias",
+    "dias_estoque": 0.0,
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -5134,9 +5134,9 @@
     "unidade_rotulo": "Bandeja",
     "curva": "B",
     "giro": "MEDIO",
-    "estoque": -18,
-    "estoque_raw": -18,
-    "estoque_formatado": "-18 bdj",
+    "estoque": -227,
+    "estoque_raw": -227,
+    "estoque_formatado": "-227 bdj",
     "preco_venda": 3.48,
     "custo_liquido": 5.13,
     "margem_pdv": "49.7%",
@@ -5147,7 +5147,7 @@
     "dias_sem_venda_str": "Hoje (0 dias)",
     "idade_estoque": "0 Dias",
     "dias_estoque": 0.0,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -5159,9 +5159,9 @@
     "unidade_rotulo": "Bandeja",
     "curva": "C",
     "giro": "BAIXO",
-    "estoque": 27,
-    "estoque_raw": 27,
-    "estoque_formatado": "27 bdj",
+    "estoque": 0,
+    "estoque_raw": 0,
+    "estoque_formatado": "0 bdj",
     "preco_venda": 49.9,
     "custo_liquido": 9.86,
     "margem_pdv": "53.7%",
@@ -5170,9 +5170,9 @@
     "ult_compra_str": "19/10/2026 (5d)",
     "dias_sem_venda": 31,
     "dias_sem_venda_str": "31 dias",
-    "idade_estoque": "35 Dias",
-    "dias_estoque": 145.0,
-    "data_coleta": "2026-12-02"
+    "idade_estoque": "0 Dias",
+    "dias_estoque": 0.0,
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -5184,9 +5184,9 @@
     "unidade_rotulo": "Unidade",
     "curva": "C",
     "giro": "BAIXO",
-    "estoque": 9,
-    "estoque_raw": 9,
-    "estoque_formatado": "9 un",
+    "estoque": 0,
+    "estoque_raw": 0,
+    "estoque_formatado": "0 un",
     "preco_venda": 5.98,
     "custo_liquido": 18.98,
     "margem_pdv": "54.5%",
@@ -5195,9 +5195,9 @@
     "ult_compra_str": "16/10/2026 (8d)",
     "dias_sem_venda": 0,
     "dias_sem_venda_str": "Hoje (0 dias)",
-    "idade_estoque": "3 Dias",
-    "dias_estoque": 225.0,
-    "data_coleta": "2026-12-02"
+    "idade_estoque": "0 Dias",
+    "dias_estoque": 0.0,
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -5222,7 +5222,7 @@
     "dias_sem_venda_str": "16 dias",
     "idade_estoque": "3 Dias",
     "dias_estoque": 225.0,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -5234,9 +5234,9 @@
     "unidade_rotulo": "Unidade",
     "curva": "C",
     "giro": "BAIXO",
-    "estoque": 7,
-    "estoque_raw": 7,
-    "estoque_formatado": "7 un",
+    "estoque": 0,
+    "estoque_raw": 0,
+    "estoque_formatado": "0 un",
     "preco_venda": 14.9,
     "custo_liquido": 25.81,
     "margem_pdv": "36.1%",
@@ -5245,9 +5245,9 @@
     "ult_compra_str": "19/10/2026 (5d)",
     "dias_sem_venda": 0,
     "dias_sem_venda_str": "Hoje (0 dias)",
-    "idade_estoque": "4 Dias",
-    "dias_estoque": 181.3,
-    "data_coleta": "2026-12-02"
+    "idade_estoque": "0 Dias",
+    "dias_estoque": 0.0,
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -5259,9 +5259,9 @@
     "unidade_rotulo": "Bandeja",
     "curva": "C",
     "giro": "BAIXO",
-    "estoque": 61,
-    "estoque_raw": 61,
-    "estoque_formatado": "61 bdj",
+    "estoque": 60,
+    "estoque_raw": 60,
+    "estoque_formatado": "60 bdj",
     "preco_venda": 10.98,
     "custo_liquido": 4.71,
     "margem_pdv": "63.1%",
@@ -5272,7 +5272,7 @@
     "dias_sem_venda_str": "33 dias",
     "idade_estoque": "6 Dias",
     "dias_estoque": 79.9,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -5297,7 +5297,7 @@
     "dias_sem_venda_str": "1 dia",
     "idade_estoque": "0 Dias",
     "dias_estoque": 0.0,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -5322,7 +5322,7 @@
     "dias_sem_venda_str": "1 dia",
     "idade_estoque": "0 Dias",
     "dias_estoque": 0.0,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -5334,9 +5334,9 @@
     "unidade_rotulo": "Bandeja",
     "curva": "C",
     "giro": "BAIXO",
-    "estoque": 41,
-    "estoque_raw": 41,
-    "estoque_formatado": "41 bdj",
+    "estoque": 0,
+    "estoque_raw": 0,
+    "estoque_formatado": "0 bdj",
     "preco_venda": 5.48,
     "custo_liquido": 6.61,
     "margem_pdv": "49.8%",
@@ -5345,9 +5345,9 @@
     "ult_compra_str": "23/10/2026 (1d)",
     "dias_sem_venda": 1,
     "dias_sem_venda_str": "1 dia",
-    "idade_estoque": "23 Dias",
-    "dias_estoque": 110.9,
-    "data_coleta": "2026-12-02"
+    "idade_estoque": "0 Dias",
+    "dias_estoque": 0.0,
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -5372,7 +5372,7 @@
     "dias_sem_venda_str": "66 dias",
     "idade_estoque": "0 Dias",
     "dias_estoque": 0.0,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -5397,7 +5397,7 @@
     "dias_sem_venda_str": "96 dias",
     "idade_estoque": "0 Dias",
     "dias_estoque": 0.0,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -5409,9 +5409,9 @@
     "unidade_rotulo": "Bandeja",
     "curva": "C",
     "giro": "BAIXO",
-    "estoque": 141,
-    "estoque_raw": 141,
-    "estoque_formatado": "141 bdj",
+    "estoque": 0,
+    "estoque_raw": 0,
+    "estoque_formatado": "0 bdj",
     "preco_venda": 8.98,
     "custo_liquido": 9.06,
     "margem_pdv": "47.0%",
@@ -5420,9 +5420,9 @@
     "ult_compra_str": "19/10/2026 (5d)",
     "dias_sem_venda": 0,
     "dias_sem_venda_str": "Hoje (0 dias)",
-    "idade_estoque": "Dias",
+    "idade_estoque": "0 Dias",
     "dias_estoque": 0.0,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -5447,7 +5447,7 @@
     "dias_sem_venda_str": "13 dias",
     "idade_estoque": "0 Dias",
     "dias_estoque": 0.0,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -5472,7 +5472,7 @@
     "dias_sem_venda_str": "4 dias",
     "idade_estoque": "0 Dias",
     "dias_estoque": 0.0,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -5497,7 +5497,7 @@
     "dias_sem_venda_str": "Hoje (0 dias)",
     "idade_estoque": "0 Dias",
     "dias_estoque": 0.0,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -5522,7 +5522,7 @@
     "dias_sem_venda_str": "Hoje (0 dias)",
     "idade_estoque": "0 Dias",
     "dias_estoque": 0.0,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -5547,7 +5547,7 @@
     "dias_sem_venda_str": "Sem Venda",
     "idade_estoque": "0 Dias",
     "dias_estoque": 0.0,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -5572,7 +5572,7 @@
     "dias_sem_venda_str": "34 dias",
     "idade_estoque": "Dias",
     "dias_estoque": 0.0,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -5597,7 +5597,7 @@
     "dias_sem_venda_str": "257 dias",
     "idade_estoque": "0 Dias",
     "dias_estoque": 0.0,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -5622,7 +5622,7 @@
     "dias_sem_venda_str": "632 dias",
     "idade_estoque": "0 Dias",
     "dias_estoque": 0.0,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -5634,9 +5634,9 @@
     "unidade_rotulo": "Bandeja",
     "curva": "A",
     "giro": "ALTO",
-    "estoque": 19,
-    "estoque_raw": 19,
-    "estoque_formatado": "19 bdj",
+    "estoque": 12,
+    "estoque_raw": 12,
+    "estoque_formatado": "12 bdj",
     "preco_venda": 4.98,
     "custo_liquido": 1.34,
     "margem_pdv": "73.0%",
@@ -5647,7 +5647,7 @@
     "dias_sem_venda_str": "759 dias",
     "idade_estoque": "2 Dias",
     "dias_estoque": 0.7,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -5659,9 +5659,9 @@
     "unidade_rotulo": "Unidade",
     "curva": "B",
     "giro": "MEDIO",
-    "estoque": 2,
-    "estoque_raw": 2,
-    "estoque_formatado": "2 un",
+    "estoque": 0,
+    "estoque_raw": 0,
+    "estoque_formatado": "0 un",
     "preco_venda": 12.98,
     "custo_liquido": 4.51,
     "margem_pdv": "22.5%",
@@ -5672,7 +5672,7 @@
     "dias_sem_venda_str": "7 dias",
     "idade_estoque": "0 Dias",
     "dias_estoque": 0.0,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -5684,9 +5684,9 @@
     "unidade_rotulo": "Bandeja",
     "curva": "A",
     "giro": "ALTO",
-    "estoque": 11,
-    "estoque_raw": 11,
-    "estoque_formatado": "11 bdj",
+    "estoque": 10,
+    "estoque_raw": 10,
+    "estoque_formatado": "10 bdj",
     "preco_venda": 9.98,
     "custo_liquido": 1.46,
     "margem_pdv": "85.4%",
@@ -5697,7 +5697,7 @@
     "dias_sem_venda_str": "Hoje (0 dias)",
     "idade_estoque": "2 Dias",
     "dias_estoque": 3.8,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -5722,7 +5722,7 @@
     "dias_sem_venda_str": "Hoje (0 dias)",
     "idade_estoque": "0 Dias",
     "dias_estoque": 0.0,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -5734,9 +5734,9 @@
     "unidade_rotulo": "Bandeja",
     "curva": "A",
     "giro": "ALTO",
-    "estoque": 6,
-    "estoque_raw": 6,
-    "estoque_formatado": "6 bdj",
+    "estoque": 5,
+    "estoque_raw": 5,
+    "estoque_formatado": "5 bdj",
     "preco_venda": 10.98,
     "custo_liquido": 3.08,
     "margem_pdv": "57.1%",
@@ -5747,7 +5747,7 @@
     "dias_sem_venda_str": "Hoje (0 dias)",
     "idade_estoque": "",
     "dias_estoque": 0.0,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -5772,7 +5772,7 @@
     "dias_sem_venda_str": "3 dias",
     "idade_estoque": "0 Dias",
     "dias_estoque": 0.0,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -5784,9 +5784,9 @@
     "unidade_rotulo": "Bandeja",
     "curva": "B",
     "giro": "MEDIO",
-    "estoque": 6,
-    "estoque_raw": 6,
-    "estoque_formatado": "6 bdj",
+    "estoque": 0,
+    "estoque_raw": 0,
+    "estoque_formatado": "0 bdj",
     "preco_venda": 6.98,
     "custo_liquido": 2.48,
     "margem_pdv": "68.5%",
@@ -5797,7 +5797,7 @@
     "dias_sem_venda_str": "Hoje (0 dias)",
     "idade_estoque": "0 Dias",
     "dias_estoque": 0.0,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -5809,9 +5809,9 @@
     "unidade_rotulo": "Bandeja",
     "curva": "B",
     "giro": "MEDIO",
-    "estoque": 6,
-    "estoque_raw": 6,
-    "estoque_formatado": "6 bdj",
+    "estoque": 0,
+    "estoque_raw": 0,
+    "estoque_formatado": "0 bdj",
     "preco_venda": 6.91,
     "custo_liquido": 2.81,
     "margem_pdv": "47.5%",
@@ -5820,9 +5820,9 @@
     "ult_compra_str": "16/10/2026 (8d)",
     "dias_sem_venda": 0,
     "dias_sem_venda_str": "Hoje (0 dias)",
-    "idade_estoque": "4 Dias",
-    "dias_estoque": 9.2,
-    "data_coleta": "2026-12-02"
+    "idade_estoque": "0 Dias",
+    "dias_estoque": 0.0,
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -5834,9 +5834,9 @@
     "unidade_rotulo": "Bandeja",
     "curva": "B",
     "giro": "MEDIO",
-    "estoque": 19,
-    "estoque_raw": 19,
-    "estoque_formatado": "19 bdj",
+    "estoque": 0,
+    "estoque_raw": 0,
+    "estoque_formatado": "0 bdj",
     "preco_venda": 13.98,
     "custo_liquido": 7.57,
     "margem_pdv": "46.3%",
@@ -5845,9 +5845,9 @@
     "ult_compra_str": "19/10/2026 (5d)",
     "dias_sem_venda": 0,
     "dias_sem_venda_str": "Hoje (0 dias)",
-    "idade_estoque": "92 Dias",
+    "idade_estoque": "0 Dias",
     "dias_estoque": 0.0,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -5872,7 +5872,7 @@
     "dias_sem_venda_str": "1 dia",
     "idade_estoque": "0 Dias",
     "dias_estoque": 0.0,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -5884,9 +5884,9 @@
     "unidade_rotulo": "Bandeja",
     "curva": "B",
     "giro": "MEDIO",
-    "estoque": 12,
-    "estoque_raw": 12,
-    "estoque_formatado": "12 bdj",
+    "estoque": 0,
+    "estoque_raw": 0,
+    "estoque_formatado": "0 bdj",
     "preco_venda": 21.9,
     "custo_liquido": 2.56,
     "margem_pdv": "51.8%",
@@ -5895,9 +5895,9 @@
     "ult_compra_str": "16/09/2026 (38d)",
     "dias_sem_venda": 0,
     "dias_sem_venda_str": "Hoje (0 dias)",
-    "idade_estoque": "9 Dias",
-    "dias_estoque": 12.2,
-    "data_coleta": "2026-12-02"
+    "idade_estoque": "0 Dias",
+    "dias_estoque": 0.0,
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -5922,7 +5922,7 @@
     "dias_sem_venda_str": "2 dias",
     "idade_estoque": "0 Dias",
     "dias_estoque": 0.0,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -5934,9 +5934,9 @@
     "unidade_rotulo": "Unidade",
     "curva": "B",
     "giro": "MEDIO",
-    "estoque": 14,
-    "estoque_raw": 14,
-    "estoque_formatado": "14 un",
+    "estoque": 0,
+    "estoque_raw": 0,
+    "estoque_formatado": "0 un",
     "preco_venda": 5.48,
     "custo_liquido": 6.67,
     "margem_pdv": "49.8%",
@@ -5945,9 +5945,9 @@
     "ult_compra_str": "23/10/2026 (1d)",
     "dias_sem_venda": 1,
     "dias_sem_venda_str": "1 dia",
-    "idade_estoque": "1 Dias",
-    "dias_estoque": 5.0,
-    "data_coleta": "2026-12-02"
+    "idade_estoque": "0 Dias",
+    "dias_estoque": 0.0,
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -5959,9 +5959,9 @@
     "unidade_rotulo": "Bandeja",
     "curva": "A",
     "giro": "ALTO",
-    "estoque": -2,
-    "estoque_raw": -2,
-    "estoque_formatado": "-2 bdj",
+    "estoque": 0,
+    "estoque_raw": 0,
+    "estoque_formatado": "0 bdj",
     "preco_venda": 4.98,
     "custo_liquido": 2.42,
     "margem_pdv": "54.9%",
@@ -5972,7 +5972,7 @@
     "dias_sem_venda_str": "Hoje (0 dias)",
     "idade_estoque": "0 Dias",
     "dias_estoque": 0.0,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -5984,9 +5984,9 @@
     "unidade_rotulo": "Bandeja",
     "curva": "A",
     "giro": "ALTO",
-    "estoque": 38,
-    "estoque_raw": 38,
-    "estoque_formatado": "38 bdj",
+    "estoque": 13,
+    "estoque_raw": 13,
+    "estoque_formatado": "13 bdj",
     "preco_venda": 11.98,
     "custo_liquido": 3.94,
     "margem_pdv": "45.6%",
@@ -5997,7 +5997,7 @@
     "dias_sem_venda_str": "Hoje (0 dias)",
     "idade_estoque": "2 Dias",
     "dias_estoque": 1.7,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -6009,9 +6009,9 @@
     "unidade_rotulo": "Bandeja",
     "curva": "B",
     "giro": "MEDIO",
-    "estoque": 4,
-    "estoque_raw": 4,
-    "estoque_formatado": "4 bdj",
+    "estoque": 0,
+    "estoque_raw": 0,
+    "estoque_formatado": "0 bdj",
     "preco_venda": 9.98,
     "custo_liquido": 3.97,
     "margem_pdv": "49.9%",
@@ -6020,9 +6020,9 @@
     "ult_compra_str": "23/10/2026 (1d)",
     "dias_sem_venda": 0,
     "dias_sem_venda_str": "Hoje (0 dias)",
-    "idade_estoque": "2 Dias",
-    "dias_estoque": 1.6,
-    "data_coleta": "2026-12-02"
+    "idade_estoque": "0 Dias",
+    "dias_estoque": 0.0,
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -6047,7 +6047,7 @@
     "dias_sem_venda_str": "Hoje (0 dias)",
     "idade_estoque": "0 Dias",
     "dias_estoque": 0.0,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -6072,7 +6072,7 @@
     "dias_sem_venda_str": "1 dia",
     "idade_estoque": "0 Dias",
     "dias_estoque": 0.0,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -6084,9 +6084,9 @@
     "unidade_rotulo": "Quilo",
     "curva": "B",
     "giro": "MEDIO",
-    "estoque": 117.51,
-    "estoque_raw": 117.51,
-    "estoque_formatado": "117,510 kg",
+    "estoque": 0.0,
+    "estoque_raw": 0.0,
+    "estoque_formatado": "0,000 kg",
     "preco_venda": 8.98,
     "custo_liquido": 4.18,
     "margem_pdv": "56.0%",
@@ -6095,9 +6095,9 @@
     "ult_compra_str": "23/10/2026 (2d)",
     "dias_sem_venda": 0,
     "dias_sem_venda_str": "Hoje (0 dias)",
-    "idade_estoque": "1 Dias",
-    "dias_estoque": 1.3,
-    "data_coleta": "2026-12-02"
+    "idade_estoque": "0 Dias",
+    "dias_estoque": 0.0,
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -6109,9 +6109,9 @@
     "unidade_rotulo": "Unidade",
     "curva": "B",
     "giro": "MEDIO",
-    "estoque": 137,
-    "estoque_raw": 137,
-    "estoque_formatado": "137 un",
+    "estoque": 0,
+    "estoque_raw": 0,
+    "estoque_formatado": "0 un",
     "preco_venda": 9.98,
     "custo_liquido": 3.89,
     "margem_pdv": "61.0%",
@@ -6120,9 +6120,9 @@
     "ult_compra_str": "24/10/2026 (1d)",
     "dias_sem_venda": 0,
     "dias_sem_venda_str": "Hoje (0 dias)",
-    "idade_estoque": "1 Dias",
-    "dias_estoque": 5.0,
-    "data_coleta": "2026-12-02"
+    "idade_estoque": "0 Dias",
+    "dias_estoque": 0.0,
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -6147,7 +6147,7 @@
     "dias_sem_venda_str": "Hoje (0 dias)",
     "idade_estoque": "0 Dias",
     "dias_estoque": 0.0,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -6159,9 +6159,9 @@
     "unidade_rotulo": "Quilo",
     "curva": "B",
     "giro": "MEDIO",
-    "estoque": 39.245,
-    "estoque_raw": 39.245,
-    "estoque_formatado": "39,245 kg",
+    "estoque": 37.005,
+    "estoque_raw": 37.005,
+    "estoque_formatado": "37,005 kg",
     "preco_venda": 8.65,
     "custo_liquido": 3.58,
     "margem_pdv": "56.0%",
@@ -6172,7 +6172,7 @@
     "dias_sem_venda_str": "Hoje (0 dias)",
     "idade_estoque": "1 Dias",
     "dias_estoque": 1.7,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -6184,9 +6184,9 @@
     "unidade_rotulo": "Quilo",
     "curva": "A",
     "giro": "ALTO",
-    "estoque": -0.79,
-    "estoque_raw": -0.79,
-    "estoque_formatado": "-0,790 kg",
+    "estoque": 0.0,
+    "estoque_raw": 0.0,
+    "estoque_formatado": "0,000 kg",
     "preco_venda": 6.31,
     "custo_liquido": 3.19,
     "margem_pdv": "66.8%",
@@ -6197,7 +6197,7 @@
     "dias_sem_venda_str": "1 dia",
     "idade_estoque": "0 Dias",
     "dias_estoque": 0.0,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -6209,9 +6209,9 @@
     "unidade_rotulo": "Quilo",
     "curva": "A",
     "giro": "ALTO",
-    "estoque": 16.01,
-    "estoque_raw": 16.01,
-    "estoque_formatado": "16,010 kg",
+    "estoque": 9.965,
+    "estoque_raw": 9.965,
+    "estoque_formatado": "9,965 kg",
     "preco_venda": 5.98,
     "custo_liquido": 3.49,
     "margem_pdv": "58.1%",
@@ -6222,7 +6222,7 @@
     "dias_sem_venda_str": "497 dias",
     "idade_estoque": "0 Dias",
     "dias_estoque": 0.0,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -6234,9 +6234,9 @@
     "unidade_rotulo": "Unidade",
     "curva": "B",
     "giro": "MEDIO",
-    "estoque": 31,
-    "estoque_raw": 31,
-    "estoque_formatado": "31 un",
+    "estoque": 22,
+    "estoque_raw": 22,
+    "estoque_formatado": "22 un",
     "preco_venda": 11.98,
     "custo_liquido": 4.34,
     "margem_pdv": "58.3%",
@@ -6247,7 +6247,7 @@
     "dias_sem_venda_str": "41 dias",
     "idade_estoque": "5 Dias",
     "dias_estoque": 2.0,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -6259,9 +6259,9 @@
     "unidade_rotulo": "Bandeja",
     "curva": "A",
     "giro": "ALTO",
-    "estoque": 16,
-    "estoque_raw": 16,
-    "estoque_formatado": "16 bdj",
+    "estoque": 0,
+    "estoque_raw": 0,
+    "estoque_formatado": "0 bdj",
     "preco_venda": 4.98,
     "custo_liquido": 1.56,
     "margem_pdv": "70.8%",
@@ -6270,9 +6270,9 @@
     "ult_compra_str": "24/10/2026 (0d)",
     "dias_sem_venda": 0,
     "dias_sem_venda_str": "Hoje (0 dias)",
-    "idade_estoque": "1 Dias",
+    "idade_estoque": "0 Dias",
     "dias_estoque": 0.0,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -6284,9 +6284,9 @@
     "unidade_rotulo": "Quilo",
     "curva": "A",
     "giro": "ALTO",
-    "estoque": 80.875,
-    "estoque_raw": 80.875,
-    "estoque_formatado": "80,875 kg",
+    "estoque": 64.79,
+    "estoque_raw": 64.79,
+    "estoque_formatado": "64,790 kg",
     "preco_venda": 6.73,
     "custo_liquido": 3.42,
     "margem_pdv": "59.8%",
@@ -6297,7 +6297,7 @@
     "dias_sem_venda_str": "Hoje (0 dias)",
     "idade_estoque": "0 Dias",
     "dias_estoque": 0.0,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -6309,9 +6309,9 @@
     "unidade_rotulo": "Unidade",
     "curva": "B",
     "giro": "MEDIO",
-    "estoque": -1,
-    "estoque_raw": -1,
-    "estoque_formatado": "-1 un",
+    "estoque": -6,
+    "estoque_raw": -6,
+    "estoque_formatado": "-6 un",
     "preco_venda": 9.99,
     "custo_liquido": 3.31,
     "margem_pdv": "58.0%",
@@ -6322,7 +6322,7 @@
     "dias_sem_venda_str": "2 dias",
     "idade_estoque": "0 Dias",
     "dias_estoque": 0.0,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -6334,9 +6334,9 @@
     "unidade_rotulo": "Unidade",
     "curva": "B",
     "giro": "MEDIO",
-    "estoque": 44,
-    "estoque_raw": 44,
-    "estoque_formatado": "44 un",
+    "estoque": 0,
+    "estoque_raw": 0,
+    "estoque_formatado": "0 un",
     "preco_venda": 5.98,
     "custo_liquido": 3.35,
     "margem_pdv": "41.5%",
@@ -6345,9 +6345,9 @@
     "ult_compra_str": "22/10/2026 (2d)",
     "dias_sem_venda": 0,
     "dias_sem_venda_str": "Hoje (0 dias)",
-    "idade_estoque": "3 Dias",
-    "dias_estoque": 7.2,
-    "data_coleta": "2026-12-02"
+    "idade_estoque": "0 Dias",
+    "dias_estoque": 0.0,
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -6359,9 +6359,9 @@
     "unidade_rotulo": "Unidade",
     "curva": "B",
     "giro": "MEDIO",
-    "estoque": 13,
-    "estoque_raw": 13,
-    "estoque_formatado": "13 un",
+    "estoque": 2,
+    "estoque_raw": 2,
+    "estoque_formatado": "2 un",
     "preco_venda": 9.97,
     "custo_liquido": 3.5,
     "margem_pdv": "64.9%",
@@ -6372,7 +6372,7 @@
     "dias_sem_venda_str": "Hoje (0 dias)",
     "idade_estoque": "1 Dias",
     "dias_estoque": 5.6,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -6384,9 +6384,9 @@
     "unidade_rotulo": "Unidade",
     "curva": "A",
     "giro": "ALTO",
-    "estoque": -9,
-    "estoque_raw": -9,
-    "estoque_formatado": "-9 un",
+    "estoque": 0,
+    "estoque_raw": 0,
+    "estoque_formatado": "0 un",
     "preco_venda": 3.48,
     "custo_liquido": 3.39,
     "margem_pdv": "49.7%",
@@ -6397,7 +6397,7 @@
     "dias_sem_venda_str": "Hoje (0 dias)",
     "idade_estoque": "0 Dias",
     "dias_estoque": 0.0,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -6409,9 +6409,9 @@
     "unidade_rotulo": "Unidade",
     "curva": "A",
     "giro": "ALTO",
-    "estoque": 19,
-    "estoque_raw": 19,
-    "estoque_formatado": "19 un",
+    "estoque": -6,
+    "estoque_raw": -6,
+    "estoque_formatado": "-6 un",
     "preco_venda": 5.98,
     "custo_liquido": 3.03,
     "margem_pdv": "51.5%",
@@ -6422,7 +6422,7 @@
     "dias_sem_venda_str": "Hoje (0 dias)",
     "idade_estoque": "0 Dias",
     "dias_estoque": 0.0,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -6434,9 +6434,9 @@
     "unidade_rotulo": "Unidade",
     "curva": "A",
     "giro": "ALTO",
-    "estoque": 24,
-    "estoque_raw": 24,
-    "estoque_formatado": "24 un",
+    "estoque": 9,
+    "estoque_raw": 9,
+    "estoque_formatado": "9 un",
     "preco_venda": 5.98,
     "custo_liquido": 3.2,
     "margem_pdv": "41.5%",
@@ -6447,7 +6447,7 @@
     "dias_sem_venda_str": "Hoje (0 dias)",
     "idade_estoque": "0 Dias",
     "dias_estoque": 0.0,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -6459,9 +6459,9 @@
     "unidade_rotulo": "Unidade",
     "curva": "A",
     "giro": "ALTO",
-    "estoque": 214,
-    "estoque_raw": 214,
-    "estoque_formatado": "214 un",
+    "estoque": -24,
+    "estoque_raw": -24,
+    "estoque_formatado": "-24 un",
     "preco_venda": 5.48,
     "custo_liquido": 2.75,
     "margem_pdv": "49.8%",
@@ -6470,9 +6470,9 @@
     "ult_compra_str": "23/10/2026 (1d)",
     "dias_sem_venda": 0,
     "dias_sem_venda_str": "Hoje (0 dias)",
-    "idade_estoque": "1 Dias",
-    "dias_estoque": 4.0,
-    "data_coleta": "2026-12-02"
+    "idade_estoque": "0 Dias",
+    "dias_estoque": 0.0,
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -6484,9 +6484,9 @@
     "unidade_rotulo": "Unidade",
     "curva": "B",
     "giro": "MEDIO",
-    "estoque": 5,
-    "estoque_raw": 5,
-    "estoque_formatado": "5 un",
+    "estoque": 0,
+    "estoque_raw": 0,
+    "estoque_formatado": "0 un",
     "preco_venda": 15.9,
     "custo_liquido": 2.0,
     "margem_pdv": "65.7%",
@@ -6495,9 +6495,9 @@
     "ult_compra_str": "23/10/2026 (1d)",
     "dias_sem_venda": 0,
     "dias_sem_venda_str": "Hoje (0 dias)",
-    "idade_estoque": "1 Dias",
-    "dias_estoque": 3.0,
-    "data_coleta": "2026-12-02"
+    "idade_estoque": "0 Dias",
+    "dias_estoque": 0.0,
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -6509,9 +6509,9 @@
     "unidade_rotulo": "Quilo",
     "curva": "A",
     "giro": "ALTO",
-    "estoque": 29.127,
-    "estoque_raw": 29.127,
-    "estoque_formatado": "29,127 kg",
+    "estoque": 12.727,
+    "estoque_raw": 12.727,
+    "estoque_formatado": "12,727 kg",
     "preco_venda": 9.98,
     "custo_liquido": 15.63,
     "margem_pdv": "63.2%",
@@ -6522,7 +6522,7 @@
     "dias_sem_venda_str": "Hoje (0 dias)",
     "idade_estoque": "4 Dias",
     "dias_estoque": 4.9,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -6534,9 +6534,9 @@
     "unidade_rotulo": "Bandeja",
     "curva": "B",
     "giro": "MEDIO",
-    "estoque": 18,
-    "estoque_raw": 18,
-    "estoque_formatado": "18 bdj",
+    "estoque": 0,
+    "estoque_raw": 0,
+    "estoque_formatado": "0 bdj",
     "preco_venda": 11.88,
     "custo_liquido": 6.0,
     "margem_pdv": "46.5%",
@@ -6545,9 +6545,9 @@
     "ult_compra_str": "21/10/2026 (3d)",
     "dias_sem_venda": 0,
     "dias_sem_venda_str": "Hoje (0 dias)",
-    "idade_estoque": "1 Dias",
-    "dias_estoque": 3.0,
-    "data_coleta": "2026-12-02"
+    "idade_estoque": "0 Dias",
+    "dias_estoque": 0.0,
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -6559,9 +6559,9 @@
     "unidade_rotulo": "Unidade",
     "curva": "B",
     "giro": "MEDIO",
-    "estoque": 14,
-    "estoque_raw": 14,
-    "estoque_formatado": "14 un",
+    "estoque": 0,
+    "estoque_raw": 0,
+    "estoque_formatado": "0 un",
     "preco_venda": 8.98,
     "custo_liquido": 14.57,
     "margem_pdv": "53.5%",
@@ -6570,9 +6570,9 @@
     "ult_compra_str": "19/10/2026 (5d)",
     "dias_sem_venda": 1,
     "dias_sem_venda_str": "1 dia",
-    "idade_estoque": "12 Dias",
-    "dias_estoque": 48.4,
-    "data_coleta": "2026-12-02"
+    "idade_estoque": "0 Dias",
+    "dias_estoque": 0.0,
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -6597,7 +6597,7 @@
     "dias_sem_venda_str": "9 dias",
     "idade_estoque": "12 Dias",
     "dias_estoque": 48.4,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -6609,9 +6609,9 @@
     "unidade_rotulo": "Bandeja",
     "curva": "B",
     "giro": "MEDIO",
-    "estoque": 74,
-    "estoque_raw": 74,
-    "estoque_formatado": "74 bdj",
+    "estoque": 0,
+    "estoque_raw": 0,
+    "estoque_formatado": "0 bdj",
     "preco_venda": 12.98,
     "custo_liquido": 8.26,
     "margem_pdv": "53.4%",
@@ -6620,9 +6620,9 @@
     "ult_compra_str": "16/09/2026 (38d)",
     "dias_sem_venda": 5,
     "dias_sem_venda_str": "5 dias",
-    "idade_estoque": "38 Dias",
-    "dias_estoque": 75.0,
-    "data_coleta": "2026-12-02"
+    "idade_estoque": "0 Dias",
+    "dias_estoque": 0.0,
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -6634,9 +6634,9 @@
     "unidade_rotulo": "Unidade",
     "curva": "B",
     "giro": "MEDIO",
-    "estoque": 38,
-    "estoque_raw": 38,
-    "estoque_formatado": "38 un",
+    "estoque": 0,
+    "estoque_raw": 0,
+    "estoque_formatado": "0 un",
     "preco_venda": 7.98,
     "custo_liquido": 3.15,
     "margem_pdv": "69.2%",
@@ -6645,9 +6645,9 @@
     "ult_compra_str": "24/10/2026 (0d)",
     "dias_sem_venda": 0,
     "dias_sem_venda_str": "Hoje (0 dias)",
-    "idade_estoque": "74 Dias",
-    "dias_estoque": 190.4,
-    "data_coleta": "2026-12-02"
+    "idade_estoque": "0 Dias",
+    "dias_estoque": 0.0,
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -6659,9 +6659,9 @@
     "unidade_rotulo": "Bandeja",
     "curva": "A",
     "giro": "ALTO",
-    "estoque": 64,
-    "estoque_raw": 64,
-    "estoque_formatado": "64 bdj",
+    "estoque": 63,
+    "estoque_raw": 63,
+    "estoque_formatado": "63 bdj",
     "preco_venda": 6.98,
     "custo_liquido": 8.22,
     "margem_pdv": "54.2%",
@@ -6672,7 +6672,7 @@
     "dias_sem_venda_str": "Hoje (0 dias)",
     "idade_estoque": "2 Dias",
     "dias_estoque": 9.5,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -6684,9 +6684,9 @@
     "unidade_rotulo": "Bandeja",
     "curva": "A",
     "giro": "ALTO",
-    "estoque": 57,
-    "estoque_raw": 57,
-    "estoque_formatado": "57 bdj",
+    "estoque": 56,
+    "estoque_raw": 56,
+    "estoque_formatado": "56 bdj",
     "preco_venda": 16.98,
     "custo_liquido": 23.73,
     "margem_pdv": "44.1%",
@@ -6697,7 +6697,7 @@
     "dias_sem_venda_str": "2 dias",
     "idade_estoque": "29 Dias",
     "dias_estoque": 98.3,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -6709,9 +6709,9 @@
     "unidade_rotulo": "Unidade",
     "curva": "B",
     "giro": "MEDIO",
-    "estoque": 22,
-    "estoque_raw": 22,
-    "estoque_formatado": "22 un",
+    "estoque": 8,
+    "estoque_raw": 8,
+    "estoque_formatado": "8 un",
     "preco_venda": 5.48,
     "custo_liquido": 2.8,
     "margem_pdv": "49.5%",
@@ -6722,7 +6722,7 @@
     "dias_sem_venda_str": "Hoje (0 dias)",
     "idade_estoque": "35 Dias",
     "dias_estoque": 98.8,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -6734,9 +6734,9 @@
     "unidade_rotulo": "Quilo",
     "curva": "B",
     "giro": "MEDIO",
-    "estoque": 19.98,
-    "estoque_raw": 19.98,
-    "estoque_formatado": "19,980 kg",
+    "estoque": 0.0,
+    "estoque_raw": 0.0,
+    "estoque_formatado": "0,000 kg",
     "preco_venda": 5.48,
     "custo_liquido": 15.64,
     "margem_pdv": "49.8%",
@@ -6745,9 +6745,9 @@
     "ult_compra_str": "23/10/2026 (1d)",
     "dias_sem_venda": 0,
     "dias_sem_venda_str": "Hoje (0 dias)",
-    "idade_estoque": "1 Dias",
-    "dias_estoque": 4.0,
-    "data_coleta": "2026-12-02"
+    "idade_estoque": "0 Dias",
+    "dias_estoque": 0.0,
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -6759,9 +6759,9 @@
     "unidade_rotulo": "Quilo",
     "curva": "B",
     "giro": "MEDIO",
-    "estoque": 13.48,
-    "estoque_raw": 13.48,
-    "estoque_formatado": "13,480 kg",
+    "estoque": 0.0,
+    "estoque_raw": 0.0,
+    "estoque_formatado": "0,000 kg",
     "preco_venda": 5.48,
     "custo_liquido": 5.74,
     "margem_pdv": "49.8%",
@@ -6770,9 +6770,9 @@
     "ult_compra_str": "23/10/2026 (1d)",
     "dias_sem_venda": 1,
     "dias_sem_venda_str": "1 dia",
-    "idade_estoque": "2 Dias",
-    "dias_estoque": 7.9,
-    "data_coleta": "2026-12-02"
+    "idade_estoque": "0 Dias",
+    "dias_estoque": 0.0,
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -6784,9 +6784,9 @@
     "unidade_rotulo": "Unidade",
     "curva": "C",
     "giro": "BAIXO",
-    "estoque": 3,
-    "estoque_raw": 3,
-    "estoque_formatado": "3 un",
+    "estoque": 0,
+    "estoque_raw": 0,
+    "estoque_formatado": "0 un",
     "preco_venda": 49.0,
     "custo_liquido": 24.89,
     "margem_pdv": "53.5%",
@@ -6795,9 +6795,9 @@
     "ult_compra_str": "20/10/2026 (4d)",
     "dias_sem_venda": 0,
     "dias_sem_venda_str": "Hoje (0 dias)",
-    "idade_estoque": "9 Dias",
+    "idade_estoque": "0 Dias",
     "dias_estoque": 0.0,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -6822,7 +6822,7 @@
     "dias_sem_venda_str": "1 dia",
     "idade_estoque": "0 Dias",
     "dias_estoque": 0.0,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -6847,7 +6847,7 @@
     "dias_sem_venda_str": "Hoje (0 dias)",
     "idade_estoque": "0 Dias",
     "dias_estoque": 0.0,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -6859,9 +6859,9 @@
     "unidade_rotulo": "Quilo",
     "curva": "B",
     "giro": "MEDIO",
-    "estoque": 200.195,
-    "estoque_raw": 200.195,
-    "estoque_formatado": "200,195 kg",
+    "estoque": 0.0,
+    "estoque_raw": 0.0,
+    "estoque_formatado": "0,000 kg",
     "preco_venda": 15.98,
     "custo_liquido": 4.62,
     "margem_pdv": "57.6%",
@@ -6872,7 +6872,7 @@
     "dias_sem_venda_str": "Hoje (0 dias)",
     "idade_estoque": "0 Dias",
     "dias_estoque": 0.0,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -6897,7 +6897,7 @@
     "dias_sem_venda_str": "30 dias",
     "idade_estoque": "0 Dias",
     "dias_estoque": 0.0,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -6922,7 +6922,7 @@
     "dias_sem_venda_str": "45 dias",
     "idade_estoque": "0 Dias",
     "dias_estoque": 0.0,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -6947,7 +6947,7 @@
     "dias_sem_venda_str": "2 dias",
     "idade_estoque": "0 Dias",
     "dias_estoque": 0.0,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "01 PER",
@@ -6959,9 +6959,9 @@
     "unidade_rotulo": "Quilo",
     "curva": "B",
     "giro": "MEDIO",
-    "estoque": 101.36,
-    "estoque_raw": 101.36,
-    "estoque_formatado": "101,360 kg",
+    "estoque": 0.0,
+    "estoque_raw": 0.0,
+    "estoque_formatado": "0,000 kg",
     "preco_venda": 19.98,
     "custo_liquido": 10.74,
     "margem_pdv": "29.7%",
@@ -6972,7 +6972,7 @@
     "dias_sem_venda_str": "Hoje (0 dias)",
     "idade_estoque": "0 Dias",
     "dias_estoque": 0.0,
-    "data_coleta": "2026-12-02"
+    "data_coleta": "2026-12-03"
   },
   {
     "loja": "02 TRE",
